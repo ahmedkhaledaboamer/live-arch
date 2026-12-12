@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { lockScroll, unlockScroll } from '../../lib/smoothScroll'
 import { ChevronLeft, ChevronRight, X } from 'lucide-react'
 import useEscapeKey from '../../hooks/useEscapeKey'
 
@@ -14,6 +15,7 @@ export default function Lightbox({ images, index, onClose, onChange }) {
     if (!open) return
     const previous = document.body.style.overflow
     document.body.style.overflow = 'hidden'
+    lockScroll()
     closeRef.current?.focus()
     const onKey = (e) => {
       if (e.key === 'ArrowRight') onChange((index + 1) % images.length)
@@ -22,6 +24,7 @@ export default function Lightbox({ images, index, onClose, onChange }) {
     window.addEventListener('keydown', onKey)
     return () => {
       document.body.style.overflow = previous
+      unlockScroll()
       window.removeEventListener('keydown', onKey)
     }
   }, [open, index, images.length, onChange])

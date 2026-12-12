@@ -5,6 +5,7 @@ import Footer from './Footer'
 import Navbar from './Navbar'
 import ScrollManager from './ScrollManager'
 import ScrollProgress from './ScrollProgress'
+import SmoothScroll from './SmoothScroll'
 
 export default function Layout() {
   return (
@@ -15,6 +16,7 @@ export default function Layout() {
       >
         Skip to content
       </a>
+      <SmoothScroll />
       <ScrollManager />
       <Navbar />
       <main id="main">

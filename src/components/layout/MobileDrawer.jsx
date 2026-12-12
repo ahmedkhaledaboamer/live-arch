@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { lockScroll, unlockScroll } from '../../lib/smoothScroll'
 import { ChevronDown, Phone, X } from 'lucide-react'
 import { megaMenus, navCta, navLinks } from '../../data/navigation'
 import { site } from '../../data/site'
@@ -16,9 +17,11 @@ export default function MobileDrawer({ open, onClose }) {
     if (!open) return
     const previous = document.body.style.overflow
     document.body.style.overflow = 'hidden'
+    lockScroll()
     closeButton.current?.focus()
     return () => {
       document.body.style.overflow = previous
+      unlockScroll()
     }
   }, [open])
 
@@ -32,6 +35,7 @@ export default function MobileDrawer({ open, onClose }) {
 
       <div
         id="mobile-drawer"
+        data-lenis-prevent
         role="dialog"
         aria-modal="true"
         aria-label="Menu"
