@@ -1,0 +1,177 @@
+{
+ "id": "acoustics-products-in-dubai",
+ "path": "/acoustics-products-in-dubai/",
+ "type": "hub",
+ "group": "acoustics",
+ "seoTitle": "Acoustics Products - Live Arch",
+ "title": "Live Arch Luxury Amenities – Premium Acoustic Solutions in Dubai & UAE",
+ "name": "Acoustics Products",
+ "heroImage": {
+  "src": "/images/site/2026-04-acoustics-solution-in-dubai.webp",
+  "alt": "Live Arch Luxury Amenities – Premium Acoustic Solutions in Dubai & UAE"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "If you’ve ever walked into a space where the echo hits you immediately, or where outside noise just won’t stay out, you already know how important acoustics are. Most people ignore it until it becomes a problem."
+    },
+    {
+     "type": "p",
+     "text": "Live Arch Luxury Amenities focuses on solving exactly that."
+    },
+    {
+     "type": "p",
+     "text": "We work on acoustic solutions in UAE and GCC, helping businesses and homeowners control sound, reduce noise, and improve how a space actually feels. Not just visually, but functionally."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "At Live Arch, the approach is simple. It’s not just about selling materials, it’s about understanding how sound behaves in a space and fixing it properly. From initial assessment to final setup, the team handles complete acoustic treatment services in UAE, including soundproofing, acoustic design, and full installation. Whether it’s a busy office that needs better privacy, a restaurant where noise levels are getting out of control, or a home theatre that doesn’t sound the way it should, the focus is always on delivering a solution that works in real life."
+    },
+    {
+     "type": "p",
+     "text": "Every space is different, and that’s where most people go wrong with acoustics. What works in one environment won’t necessarily work in another. Live Arch provides customized soundproofing solutions in UAE for a wide range of spaces including homes, offices, auditoriums, restaurants, caravans, and home cinemas. The idea is not just to reduce noise, but to create a balanced sound environment that improves comfort, clarity, and overall experience."
+    },
+    {
+     "type": "p",
+     "text": "Another important factor is the quality of materials. A lot of acoustic issues come from using the wrong products or low-grade materials. Live Arch offers a wide variety of acoustic panels and acoustic materials in UAE, with more than 150 options to choose from based on performance and design requirements. From clean, minimal finishes to more premium and luxurious designs, every product is made to meet international standards while also enhancing the look of the space."
+    },
+    {
+     "type": "p",
+     "text": "What really makes the difference is the team behind the work. With strong technical expertise and hands-on experience, Live Arch focuses on delivering reliable results without overcomplicating the process. The goal is straightforward — control noise, improve sound quality, and make the space more functional. At the same time, they maintain competitive pricing, making professional acoustic treatment in UAE accessible without compromising on quality."
+    },
+    {
+     "type": "p",
+     "text": "Today, acoustics play a bigger role than most people realize. In offices, it improves concentration and privacy. In homes, it creates a more peaceful environment. In commercial spaces, it directly impacts customer experience. Investing in proper soundproofing in UAE is no longer optional if you want a space that feels complete."
+    },
+    {
+     "type": "p",
+     "text": "Live Arch brings everything together under one roof, offering complete acoustic solutions that are practical, reliable, and built to last."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "cards",
+   "variant": "link",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-12-a10.webp",
+      "alt": "Auditorium Acoustics"
+     },
+     "title": "Auditorium Acoustics",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/auditorium-acoustics/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-new-project-2022-10-29t133855-790-1024x576-1.webp",
+      "alt": "Wall Acoustics"
+     },
+     "title": "Wall Acoustics",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/wall-acoustics/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2026-04-image-30.webp",
+      "alt": "Ceiling Acoustics"
+     },
+     "title": "Ceiling Acoustics",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/ceiling-acoustics/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-10-luxury-home-theater-banner.webp",
+      "alt": "Theater Acoustics"
+     },
+     "title": "Theater Acoustics",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/theater-acoustics/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2026-04-image-31.webp",
+      "alt": "Pet Acoustic Panel"
+     },
+     "title": "Pet Acoustic Panel",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/pet-acoustic-panels/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-starry-sky-ceilings-home-theater-1024x672-1.webp",
+      "alt": "Stretch Ceiling"
+     },
+     "title": "Stretch Ceiling",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/stretch-ceiling/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-new-project-2022-10-29t133855-790-1024x576-1.webp",
+      "alt": "Silent Pods"
+     },
+     "title": "Silent Pods",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/silent-pods/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": null,
+     "title": "MLV (Mass Loaded Vinyl)",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/mlv-mass-loaded-vinyl/",
+      "label": "Explore"
+     }
+    }
+   ]
+  }
+ ],
+ "description": "If you’ve ever walked into a space where the echo hits you immediately, or where outside noise just won’t stay out, you already know how important acoustics…",
+ "gallery": [
+  {
+   "src": "/images/site/2026-04-acoustics-solution-in-dubai.webp",
+   "alt": "Live Arch Luxury Amenities – Premium Acoustic Solutions in Dubai & UAE"
+  }
+ ]
+}

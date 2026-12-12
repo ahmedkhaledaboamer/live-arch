@@ -1,0 +1,467 @@
+{
+ "id": "genelec-suppliers-in-dubai",
+ "path": "/genelec-suppliers-in-dubai/",
+ "type": "brand",
+ "group": "brands",
+ "parent": null,
+ "order": 2,
+ "seoTitle": "Genelec - Live Arch",
+ "title": "Genelec",
+ "name": "Genelec",
+ "heroImage": {
+  "src": "/images/site/2025-12-genelec-logo.webp",
+  "alt": "Genelec"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Experience sound with exceptional clarity, accuracy, and power through GENELEC loudspeakers, professionally calibrated and fine-tuned by MKB Bespoke Audio to match your space perfectly. This isn’t off-the-shelf audio. It’s precision sound, designed around how you listen."
+    },
+    {
+     "type": "p",
+     "text": "GENELEC is more than a name in professional audio. It’s a benchmark. For over 45 years, the brand has led the world in reference-grade loudspeakers, trusted by recording studios, broadcast networks, and post-production facilities across the globe."
+    },
+    {
+     "type": "p",
+     "text": "The iconic GENELEC design is purposeful, not decorative. Crafted from recycled aluminium, each enclosure is engineered to reduce sound diffraction and create a wide, balanced listening area with remarkable consistency. The result is natural, detailed audio that feels effortless and immersive."
+    },
+    {
+     "type": "p",
+     "text": "As an experienced GENELEC supplier offering expert installation in Dubai, MKB Bespoke Audio ensures every speaker is optimally positioned, calibrated, and integrated for your environment, whether it’s a private home, studio, or commercial space. This is sound engineered to perform exactly as it should."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "prose",
+   "title": "Genelec Professional Audio Solutions | Installation in Dubai",
+   "content": [
+    {
+     "type": "p",
+     "text": "At Live Arch Audio, precision isn’t a buzzword. It’s the foundation of everything we design. That’s why our AV solutions are built around Genelec loudspeakers, the global reference standard for professional audio monitoring."
+    },
+    {
+     "type": "p",
+     "text": "From recording studios and post-production suites to high-performance listening rooms, Genelec delivers unmatched clarity, tonal accuracy, and long-term reliability. These are speakers trusted by sound engineers and creators who cannot afford guesswork in their audio."
+    },
+    {
+     "type": "p",
+     "text": "When Genelec loudspeakers are paired with our bespoke AV design and calibration expertise, the result is a listening and monitoring experience with zero compromise. As an authorized Genelec supplier offering professional installation in Dubai, Live Arch Audio creates sound environments where every detail is heard exactly as intended."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-12-genlec.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "variant": "product",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-12-3440a-musta-sivu-logo-kopio.webp",
+      "alt": "3440A Smart IP Active Subwoofer"
+     },
+     "title": "3440A Smart IP Active Subwoofer",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "https://wa.me/971522703144?text=Hi%2C%20I%20am%20interested%20in%20the%203440A%20Smart%20IP%20Active%20Subwoofer",
+      "label": "Enquire on WhatsApp",
+      "external": true
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-pd4010amm01-b4b9ced3-633a-4e1a-a.webp",
+      "alt": "4010AM Installation Speaker"
+     },
+     "title": "4010AM Installation Speaker",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "https://wa.me/971522703144?text=Hi%2C%20I%20am%20interested%20in%20the%204010AM%20Installation%20Speaker",
+      "label": "Enquire on WhatsApp",
+      "external": true
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-4020cmm-k01.webp",
+      "alt": "4020C Installation Speaker"
+     },
+     "title": "4020C Installation Speaker",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "https://wa.me/971522703144?text=Hi%2C%20I%20am%20interested%20in%20the%204020C%20Installation%20Speaker",
+      "label": "Enquire on WhatsApp",
+      "external": true
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-pd4040amm01.webp",
+      "alt": "4030C Installation Speaker"
+     },
+     "title": "4030C Installation Speaker",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "https://wa.me/971522703144?text=Hi%2C%20I%20am%20interested%20in%20the%204030C%20Installation%20Speaker",
+      "label": "Enquire on WhatsApp",
+      "external": true
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-8010-black-front.webp",
+      "alt": "8010A Studio Monitor"
+     },
+     "title": "8010A Studio Monitor",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "https://wa.me/971522703144?text=Hi%2C%20I%20am%20interested%20in%20the%208010A%20Studio%20Monitor",
+      "label": "Enquire on WhatsApp",
+      "external": true
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-black-8020-square-1-d42523fb-bdd.webp",
+      "alt": "8020DPM Studio Monitor"
+     },
+     "title": "8020DPM Studio Monitor",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "https://wa.me/971522703144?text=Hi%2C%20I%20am%20interested%20in%20the%208020DPM%20Studio%20Monitor",
+      "label": "Enquire on WhatsApp",
+      "external": true
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-black-8030-square-1-c2bed093-d9d.webp",
+      "alt": "8030C Studio Monitor"
+     },
+     "title": "8030C Studio Monitor",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "https://wa.me/971522703144?text=Hi%2C%20I%20am%20interested%20in%20the%208030C%20Studio%20Monitor",
+      "label": "Enquire on WhatsApp",
+      "external": true
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-pd8040a12.webp",
+      "alt": "8040B Studio Monitor"
+     },
+     "title": "8040B Studio Monitor",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "https://wa.me/971522703144?text=Hi%2C%20I%20am%20interested%20in%20the%208040B%20Studio%20Monitor",
+      "label": "Enquire on WhatsApp",
+      "external": true
+     }
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "eyebrow": "Installed Sound",
+   "title": "A sound statement. An icon that engages every sense.",
+   "content": [
+    {
+     "type": "p",
+     "text": "At Live Arch, we create audio systems that balance refined design with serious performance. Every solution is planned to sound exceptional while fitting naturally into the space. For installed sound environments, we rely on Genelec loudspeakers for their precision, reliability, and understated elegance."
+    },
+    {
+     "type": "p",
+     "text": "Genelec speakers deliver clean, accurate audio without drawing visual attention. Their discreet design makes them ideal for boardrooms, restaurants, retail spaces, art galleries, and auditoriums where clarity matters but aesthetics come first."
+    },
+    {
+     "type": "p",
+     "text": "As a trusted Genelec supplier providing professional audio installation in Dubai, Live Arch designs, integrates, and calibrates systems that bring professional-grade sound into real-world spaces, making every word and note feel effortless and clear."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-12-image.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "variant": "feature",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-12-image-1.webp",
+      "alt": "Active Installation Speakers"
+     },
+     "title": "Active Installation Speakers",
+     "subtitle": "",
+     "text": [
+      "Genelec 4000 Series active installation speakers combine compact design with dependable performance. With built-in amplifiers in every speaker, they deliver clean, consistent sound and long-term reliability. Ideal for commercial and professional spaces where clarity truly matters."
+     ],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-image-2.webp",
+      "alt": "Smart IP Installation Speakers"
+     },
+     "title": "Smart IP Installation Speakers",
+     "subtitle": "",
+     "text": [
+      "Genelec Smart IP loudspeakers are built for scalability without complexity. Powered and controlled through a single standard CAT cable, they deliver outstanding sound with smart networked control. Ideal for large installations, multi-room setups, and flexible spaces that demand performance with simplicity."
+     ],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-image-3.webp",
+      "alt": "Smart IP Manager"
+     },
+     "title": "Smart IP Manager",
+     "subtitle": "",
+     "text": [
+      "Every Smart IP system is powered by Smart IP Manager, Genelec’s dedicated software for configuration, control, and monitoring. It makes setup straightforward, system management intuitive, and long-term maintenance simple, even for complex installations."
+     ],
+     "link": null
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "eyebrow": "Home Audio",
+   "title": "we bring professional-grade audio into the home.",
+   "content": [
+    {
+     "type": "p",
+     "text": "Genelec’s Home Audio range brings studio-grade precision into everyday living spaces. Built on the same technology trusted in world-class studios, these speakers are designed to fit beautifully into modern homes."
+    },
+    {
+     "type": "p",
+     "text": "From music and movies to fully immersive listening, Genelec G Series loudspeakers, F Series subwoofers, and the Signature Series deliver sound that is powerful, accurate, and timeless, without compromising on design or performance."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-12-image-4.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "variant": "feature",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-12-image-5.webp",
+      "alt": "G Series Loudspeakers"
+     },
+     "title": "G Series Loudspeakers",
+     "subtitle": "",
+     "text": [
+      "The Genelec G Series blends clean Scandinavian design with the brand’s renowned sound accuracy. Available in multiple sizes, these active loudspeakers fit effortlessly into living rooms, media rooms, and any space where clear, honest sound truly matters."
+     ],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-image-6.webp",
+      "alt": "F Series Subwoofers"
+     },
+     "title": "F Series Subwoofers",
+     "subtitle": "",
+     "text": [
+      "Pair Genelec G Series loudspeakers with an F Series subwoofer to add depth, impact, and control to your sound. Compact in size yet powerful in performance, F Series subwoofers extend the low frequencies smoothly, enhancing the experience without overpowering the room."
+     ],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-image-7.webp",
+      "alt": "Signature Series"
+     },
+     "title": "Signature Series",
+     "subtitle": "",
+     "text": [
+      "For those who want something truly distinctive, the Genelec Signature Series delivers more than just sound. With handcrafted finishes and refined design details, each loudspeaker becomes a statement piece in its own right. It’s where art, craftsmanship, and uncompromising audio performance come together effortlessly."
+     ],
+     "link": null
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "variant": "product",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-12-8010-black-front.webp",
+      "alt": "G One Active Speaker"
+     },
+     "title": "G One Active Speaker",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "https://wa.me/971522703144?text=Hi%2C%20I%20am%20interested%20in%20the%20G%20One%20Active%20Speaker",
+      "label": "Enquire on WhatsApp",
+      "external": true
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-black-8020-square-1-d42523fb-bdd.webp",
+      "alt": "G Two Active Speaker"
+     },
+     "title": "G Two Active Speaker",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "https://wa.me/971522703144?text=Hi%2C%20I%20am%20interested%20in%20the%20G%20Two%20Active%20Speaker",
+      "label": "Enquire on WhatsApp",
+      "external": true
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-black-8030-square-1-c2bed093-d9d.webp",
+      "alt": "G Three Active Speaker"
+     },
+     "title": "G Three Active Speaker",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "https://wa.me/971522703144?text=Hi%2C%20I%20am%20interested%20in%20the%20G%20Three%20Active%20Speaker",
+      "label": "Enquire on WhatsApp",
+      "external": true
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-pd8040a12.webp",
+      "alt": "G Four Active Speaker"
+     },
+     "title": "G Four Active Speaker",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "https://wa.me/971522703144?text=Hi%2C%20I%20am%20interested%20in%20the%20G%20Four%20Active%20Speaker",
+      "label": "Enquire on WhatsApp",
+      "external": true
+     }
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "eyebrow": "Accessories",
+   "title": "Invisible Design. Powerful Sound. In-Wall Audio Systems",
+   "content": [
+    {
+     "type": "p",
+     "text": "At Live Arch, we understand that exceptional sound goes beyond the loudspeakers themselves. Placement, mounting, and integration make all the difference. That’s why we offer a complete range of Genelec accessories, designed to support precise positioning, clean installation, and optimal performance for both monitoring and installed sound systems."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-12-image-12.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "variant": "product",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-12-image-13.webp",
+      "alt": "8000-420 Short Ball-Joint Wall Mount"
+     },
+     "title": "8000-420 Short Ball-Joint Wall Mount",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "https://wa.me/971522703144?text=Hi%2C%20I%20am%20interested%20in%20the%208000-420%20Short%20Ball-Joint%20Wall%20Mount",
+      "label": "Enquire on WhatsApp",
+      "external": true
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-image-14.webp",
+      "alt": "8000-422 Adjustable Wall Mount"
+     },
+     "title": "8000-422 Adjustable Wall Mount",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "https://wa.me/971522703144?text=Hi%2C%20I%20am%20interested%20in%20the%208000-422%20Adjustable%20Wall%20Mount",
+      "label": "Enquire on WhatsApp",
+      "external": true
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-image-15.webp",
+      "alt": "S360-444 Wall Mount for S360, 8351 and 8361"
+     },
+     "title": "S360-444 Wall Mount for S360, 8351 and 8361",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-image-16.webp",
+      "alt": "8000-403 Small Floor Stand"
+     },
+     "title": "8000-403 Small Floor Stand",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    }
+   ]
+  }
+ ],
+ "description": "Experience sound with exceptional clarity, accuracy, and power through GENELEC loudspeakers, professionally calibrated and fine-tuned by MKB Bespoke Audio to…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-12-genelec-logo.webp",
+   "alt": "Genelec"
+  },
+  {
+   "src": "/images/site/2025-12-genlec.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-image.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-image-4.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-image-12.webp",
+   "alt": ""
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ink: #0e0e0e;
+  --color-ink-2: #161514;
+  --color-ink-3: #22201d;
+  --color-bone: #f5f1ea;
+  --color-bone-2: #ebe5da;
+  --color-stone: #8a847a;
+  --color-stone-dark: #5e5a53;
+  --color-gold: #c8a96a;
+  --color-gold-deep: #9c7f45;
+  --ease-lux: cubic-bezier(0.23, 1, 0.32, 1);
+  --nav-height: 5rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* anchor links land below the fixed navbar */
+    scroll-padding-top: var(--nav-height);
+  }
+
+  body {
+    @apply bg-bone font-sans text-ink antialiased;
+  }
+
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-ink);
+  }
+}
+
+@layer components {
+  /* Centered page width used by every section */
+  .container-site {
+    @apply mx-auto w-full max-w-site px-6 lg:px-8;
+  }
+
+  /* Standard vertical rhythm for sections */
+  .section-y {
+    @apply py-section lg:py-section-lg;
+  }
+
+  /* Visible keyboard focus in the brand gold */
+  .focus-ring {
+    @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .animate-kenburns {
+    animation: none !important;
+  }
+}

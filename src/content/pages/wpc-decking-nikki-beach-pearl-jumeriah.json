@@ -1,0 +1,85 @@
+{
+ "id": "wpc-decking-nikki-beach-pearl-jumeriah",
+ "path": "/tp-portfolios/wpc-decking-nikki-beach-pearl-jumeriah/",
+ "type": "project",
+ "seoTitle": "NIKKI BEACH PEARL JUMEIRAH - Live Arch",
+ "title": "Nikki Beach Pearl Jumeirah",
+ "name": "Nikki Beach Pearl Jumeirah",
+ "heroImage": {
+  "src": "/images/site/2025-05-wpc-decking-nikki-beach-pearl-jumeriah.webp",
+  "alt": "Nikki Beach Pearl Jumeirah"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "title": "Nikki Beach, Pearl Jumeirah – Wooden Decking Project",
+   "content": [
+    {
+     "type": "h",
+     "level": 3,
+     "text": "Project Overview"
+    },
+    {
+     "type": "p",
+     "text": "Outdoor decking at a beach club needs to handle heavy foot traffic, sun exposure, and a salty atmosphere without losing its look. Live Arch completed a full wooden decking installation at Nikki Beach on Pearl Jumeirah, delivering a clean, warm finish that matches the club’s luxury coastal style."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "features",
+   "title": "Scope of Work",
+   "items": [
+    {
+     "title": "Premium Wooden Decking",
+     "text": [
+      "We installed high-grade outdoor decking designed for durability and texture. The finish adds a natural tone that complements the white and teak palette Nikki Beach is known for."
+     ],
+     "list": []
+    },
+    {
+     "title": "Marine-Grade Installation",
+     "text": [
+      "The sub-structure and fastening system are built to perform in harsh coastal conditions. Every element is treated for moisture, corrosion, and UV exposure, giving the deck a longer life in a beachfront environment."
+     ],
+     "list": []
+    },
+    {
+     "title": "Anti-Slip Performance",
+     "text": [
+      "Surface treatment supports safety around the poolside and lounge areas. The decking retains grip while keeping the texture smooth on bare feet."
+     ],
+     "list": []
+    },
+    {
+     "title": "Turnkey Execution",
+     "text": [
+      "Our team handled everything from material sourcing to final installation. Coordination with the site management ensured minimal disruption to club operations."
+     ],
+     "list": []
+    },
+    {
+     "title": "The Result",
+     "text": [
+      "The new decking blends naturally with the beach club atmosphere. It feels warm underfoot, looks refined, and performs well in daily use. Guests get a premium outdoor experience that shows in every detail."
+     ],
+     "list": []
+    },
+    {
+     "title": "Why Live Arch",
+     "text": [
+      "The project reflects our expertise in wooden decking systems, beach club installations, and turnkey exterior projects across Dubai. We build outdoor environments that look good, last longer, and work effortlessly in real-world conditions."
+     ],
+     "list": []
+    }
+   ]
+  }
+ ],
+ "description": "Outdoor decking at a beach club needs to handle heavy foot traffic, sun exposure, and a salty atmosphere without losing its look. Live Arch completed a full…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-05-wpc-decking-nikki-beach-pearl-jumeriah.webp",
+   "alt": "Nikki Beach Pearl Jumeirah"
+  }
+ ]
+}

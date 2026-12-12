@@ -1,0 +1,78 @@
+{
+ "id": "jacuzzi-in-dubai",
+ "path": "/jacuzzi-in-dubai/",
+ "type": "service",
+ "group": "residential",
+ "parent": "/residential-amenities-in-dubai-uae/",
+ "order": 3,
+ "seoTitle": "Jacuzzi - Hot Bath - Live Arch",
+ "title": "Transform Your Home into a Private Wellness Sanctuary with a Bespoke Jacuzzi",
+ "name": "Jacuzzi & Hot Bath",
+ "heroImage": {
+  "src": "/images/site/2025-05-jacuzzi.webp",
+  "alt": "Transform Your Home into a Private Wellness Sanctuary with a Bespoke Jacuzzi"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Imagine stepping into your own luxurious private retreat, where tranquility meets sophistication—right in the heart of your home. At Live Arch, we bring that vision to life with custom-designed jacuzzis that redefine comfort, indulgence, and well-being."
+    },
+    {
+     "type": "p",
+     "text": "A luxury jacuzzi at home isn’t just a lavish addition—it’s a wellness experience that soothes your senses, relieves stress, and adds value to your lifestyle. Whether you’re looking to unwind after a long day or create a serene space to entertain guests, a jacuzzi offers the perfect fusion of relaxation and elegance."
+    },
+    {
+     "type": "p",
+     "text": "Our team at Live Arch, a leading name in jacuzzi installation in Dubai, specializes in crafting bespoke spa solutions that complement your space and reflect your personal taste. From sleek indoor installations to scenic outdoor setups, we tailor every detail to deliver an unmatched spa experience in the comfort of your home."
+    },
+    {
+     "type": "p",
+     "text": "With advanced hydrotherapy features, energy-efficient systems, and refined aesthetics, our jacuzzis combine wellness benefits with architectural beauty—turning your living space into a haven of luxury."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "prose",
+   "title": "Designing the Perfect Home Gym Space, Climate & Comfort",
+   "content": [
+    {
+     "type": "p",
+     "text": "At Live Arch, we redefine relaxation with custom-designed luxury jacuzzis in Dubai—bringing the spa experience directly to your home. Say goodbye to crowded wellness centers and enjoy on-demand indulgence right at your doorstep. Whether it’s a quick unwind after a long day or a leisurely soak on the weekend, your personal home spa is always ready."
+    },
+    {
+     "type": "p",
+     "text": "Our jacuzzis are crafted for ultimate comfort and customization—featuring adjustable jets, ambient lighting, and smart controls for water temperature and audio, tailored to your unique preferences. From sleek contemporary builds to designs that complement classic interiors, our bespoke jacuzzi installations are made to seamlessly blend with your home’s style."
+    },
+    {
+     "type": "p",
+     "text": "Beyond aesthetics, our jacuzzis are equipped with advanced hydrotherapy features, improving circulation, relieving muscle tension, and promoting overall well-being. With built-in safety measures and top-tier sanitation systems, you can relax with confidence in a clean, secure environment."
+    },
+    {
+     "type": "p",
+     "text": "Elevate your lifestyle with Live Arch’s luxury jacuzzi solutions in Dubai—where wellness meets design, and everyday moments become extraordinary."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-05-jacuzzii.webp",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "description": "Imagine stepping into your own luxurious private retreat, where tranquility meets sophistication—right in the heart of your home. At Live Arch, we bring that…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-05-jacuzzi.webp",
+   "alt": "Transform Your Home into a Private Wellness Sanctuary with a Bespoke Jacuzzi"
+  },
+  {
+   "src": "/images/site/2025-05-jacuzzii.webp",
+   "alt": ""
+  }
+ ]
+}

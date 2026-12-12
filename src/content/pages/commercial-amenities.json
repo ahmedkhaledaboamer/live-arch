@@ -1,0 +1,146 @@
+{
+ "id": "commercial-amenities",
+ "path": "/commercial-amenities/",
+ "type": "hub",
+ "group": "commercial",
+ "seoTitle": "Commercial Amenities - Live Arch",
+ "title": "Live Arch Luxury Amenities – Commercial Amenities Solutions in Dubai & UAE",
+ "name": "Commercial Amenities",
+ "heroImage": {
+  "src": "/images/site/2025-12-booth-1-1024x597-1.webp",
+  "alt": "Live Arch Luxury Amenities – Commercial Amenities Solutions in Dubai & UAE"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Commercial amenities today are not just about setting up a functional space and calling it done. In real-world projects, the expectation is much higher. Every area has a purpose, and more importantly, it has to perform consistently under daily use. Whether it’s an office, a commercial complex, a training facility, or a mixed-use development, the way these amenities are planned directly affects how people use the space and how long it continues to work without issues."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Take something like podcast rooms or silent pods. On paper, they sound simple. But once you start using them, that’s when the real challenges show up. If the acoustics aren’t handled properly, outside noise creeps in. If ventilation or comfort is ignored, people won’t use the space for long. These are small rooms, but they demand a lot of attention in terms of sound control, insulation, and overall comfort. When done right, they become some of the most used spaces in an office."
+    },
+    {
+     "type": "p",
+     "text": "Auditoriums are a different game altogether. Here, acoustics decide everything. You can have the best seating and design, but if sound doesn’t travel cleanly, the entire space fails its purpose. That’s where proper auditorium acoustics and seating layout come into play. It’s not just about panels or materials, it’s about how sound behaves inside that specific space. Getting that balance right takes experience, not guesswork."
+    },
+    {
+     "type": "p",
+     "text": "Then there are sports floorings and commercial gyms, which bring a completely different kind of demand. These spaces take constant impact, heavy movement, and high usage. The flooring has to absorb shock, provide grip, and still remain durable over time. The same goes for gym environments, where both safety and comfort matter. A poorly finished gym floor or setup shows wear very quickly, and that affects both performance and user experience."
+    },
+    {
+     "type": "p",
+     "text": "A lot of commercial projects today also look at international standards, and you’ll often see solutions inspired by markets like Turkey, especially when it comes to auditorium seating and specialized installations. The reason is simple. These setups are built with long-term use in mind, combining durability with a clean, premium finish that doesn’t fade out after a few months."
+    },
+    {
+     "type": "p",
+     "text": "What ties all of this together is how these elements are integrated into the space. Podcast rooms, silent pods, auditoriums, gyms, and flexible areas all need to coexist without feeling disconnected. When the planning is done right, the transition between these spaces feels natural. People don’t think about the design, they just use the space the way it’s meant to be used."
+    },
+    {
+     "type": "p",
+     "text": "That’s really what commercial amenities come down to. Not just adding features, but creating spaces that continue to perform, day after day, without friction. When everything is built with that mindset, the space doesn’t just look good, it actually works."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "cards",
+   "variant": "link",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-10-softwood-flooring-in-dubai.webp",
+      "alt": "Flooring Solutions"
+     },
+     "title": "Flooring Solutions",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/flooring-solutions-in-dubai/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2026-04-silent-pods-dubai.webp",
+      "alt": "Silent Pods"
+     },
+     "title": "Silent Pods",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/silent-pods/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2026-04-podcast-rooms.webp",
+      "alt": "Podcast Rooms"
+     },
+     "title": "Podcast Rooms",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/podcast-rooms-designers-in-dubai/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-izmh-mott-haven-21200-int-auditorium-2-ppt.webp",
+      "alt": "Auditorium Turnkey"
+     },
+     "title": "Auditorium Turnkey",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/auditorium-turnkey-projects-designers-in-dubai/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2026-04-image-32.webp",
+      "alt": "Sports Turnkey"
+     },
+     "title": "Sports Turnkey",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/sports-turnkey-companies-in-dubai/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-gaming-centre.webp",
+      "alt": "Gaming Centre"
+     },
+     "title": "Gaming Centre",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/gaming-centre-designers-in-dubai/",
+      "label": "Explore"
+     }
+    }
+   ]
+  }
+ ],
+ "description": "Commercial amenities today are not just about setting up a functional space and calling it done. In real-world projects, the expectation is much higher.…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-12-booth-1-1024x597-1.webp",
+   "alt": "Live Arch Luxury Amenities – Commercial Amenities Solutions in Dubai & UAE"
+  }
+ ]
+}

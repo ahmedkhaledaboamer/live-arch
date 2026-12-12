@@ -1,0 +1,212 @@
+{
+ "id": "flooring-solutions-in-dubai",
+ "path": "/flooring-solutions-in-dubai/",
+ "type": "service",
+ "group": "commercial",
+ "parent": "/commercial-amenities/",
+ "order": 0,
+ "seoTitle": "Flooring Solutions - Live Arch",
+ "title": "Leading supplier for all kinds of Wooden, SPC/LVT, Engineered Flooring Solutions in Dubai.",
+ "name": "Flooring Solutions",
+ "heroImage": {
+  "src": "/images/site/2025-05-wooden-flooring.webp",
+  "alt": "Leading supplier for all kinds of Wooden, SPC/LVT, Engineered Flooring Solutions in Dubai."
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Elevate your interiors with Live Arch’s premium wooden flooring solutions, now available across Dubai. As a trusted flooring supplier in the UAE, we offer a diverse collection of high-quality wood floors that blend timeless style with long-lasting performance. Whether you’re upgrading your home or designing a commercial space, our wooden flooring options deliver the perfect balance of elegance, durability, and practicality. Choose from a curated range of finishes and wood species—including classic oak, rich walnut, and exotic selections—crafted to suit every aesthetic and interior concept. Each flooring solution is engineered to the highest standards, ensuring beauty that endures and performance you can trust. Discover the ideal wood floor to transform your space with Live Arch."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "/images/site/2025-05-lvt-flooring.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-05-engineered-flooring.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-05-floorwooden.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-05-woodenfloorings.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-05-flooring.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-05-floorings.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "content": [],
+   "images": [
+    {
+     "src": "/images/site/2025-05-flloorswooden.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Luxury floor design applications",
+   "items": [
+    {
+     "text": "Public Buildings: Perfect for libraries, museums, and community centers, our wooden flooring offers long-lasting durability and timeless elegance to enrich public spaces."
+    },
+    {
+     "text": "Residential Homes: Bring warmth and sophistication to your living room, bedroom, or dining area with wooden floors that enhance comfort and style."
+    },
+    {
+     "text": "Commercial Spaces: Designed to withstand heavy foot traffic while maintaining a premium appearance, ideal for offices, retail environments, and restaurants."
+    },
+    {
+     "text": "Renovation Projects: Instantly refresh older homes and buildings with flooring that offers a classic yet updated aesthetic."
+    },
+    {
+     "text": "Retail Stores: Elevate product displays and create a visually appealing shopping environment with sleek, durable wood flooring."
+    },
+    {
+     "text": "Feature Areas: Make a bold statement in staircases, entryways, or accent walls with flooring that doubles as a design feature."
+    },
+    {
+     "text": "Luxury Apartments: Enhance upscale interiors with premium wooden flooring that reflects quality and elevates the living experience."
+    },
+    {
+     "text": "Hospitality Venues: Create an inviting, high-end ambiance in hotels, resorts, and guesthouses with wooden floors that impress and endure."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "variant": "link",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-10-hardwood-flooring-in-dubai.webp",
+      "alt": "Hard Wood Flooring"
+     },
+     "title": "Hard Wood Flooring",
+     "subtitle": "",
+     "text": [
+      "At Live Arch, we believe wood flooring is more than just a surface — it’s a statement of warmth, character, and timeless style. Our hardwood floors are crafted from premium, ethically sourced wood species, combining durability, sustainability, and natural beauty. We’re committed to offering eco-friendly, high-quality wooden flooring at honest prices, ensuring every plank reflects our dedication to responsible sourcing and exceptional craftsmanship. Whether for homes or commercial spaces, Live Arch wooden floors bring lasting elegance and a touch of nature to every interior."
+     ],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-10-vinyl-flooring-in-dubai.webp",
+      "alt": "Vinyl Flooring"
+     },
+     "title": "Vinyl Flooring",
+     "subtitle": "",
+     "text": [
+      "At Live Arch Trading, we bring together industry expertise and top global brands to offer an exceptional range of vinyl flooring solutions. Our collections feature stunning visual effects inspired by natural tile, stone, slate, and wood finishes, giving you the perfect blend of style, comfort, and durability. Designed for both homes and commercial spaces, our vinyl floors deliver a soft, warm feel underfoot while maintaining long-lasting performance and easy maintenance."
+     ],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-10-raised-access-flooring-in-dubai.webp",
+      "alt": "Raised Access Flooring"
+     },
+     "title": "Raised Access Flooring",
+     "subtitle": "",
+     "text": [
+      "At Live Arch Trading, we provide high-quality access flooring systems designed for modern offices, computer rooms, schools, libraries, museums, casinos, and any space that demands strength, flexibility, and quiet performance. Our access floors create the perfect foundation for smarter, more sustainable environments, allowing for easy cable management and adaptable layouts. Choose from a wide selection of surface finishes, including high-performance vinyl, and elegant wood looks like Oak and Walnut, to achieve a professional, refined aesthetic that matches your interior design vision."
+     ],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-10-carpet-flooring-in-dubai.webp",
+      "alt": "Carpet Flooring"
+     },
+     "title": "Carpet Flooring",
+     "subtitle": "",
+     "text": [
+      "At Live Arch Trading, we’ve grown into one of the leading distributors of floor covering products, proudly stocking and supplying materials from Europe’s top manufacturers. We also specialize in creating custom-designed carpets tailored to meet the unique branding and design needs of businesses. Our range includes stylish, durable tufted carpet tiles available in various pile constructions and textures—each designed to deliver outstanding visual appeal, long-lasting performance, and comfort underfoot."
+     ],
+     "link": {
+      "href": "/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-10-rubber-flooring-in-dubai.webp",
+      "alt": "Rubber Flooring"
+     },
+     "title": "Rubber Flooring",
+     "subtitle": "",
+     "text": [
+      "At Live Arch Trading, we take pride in supplying premium rubber flooring that combines quality, versatility, and sustainability—all at the right price. Our eco-friendly rubber floors are designed with both environmental responsibility and durability in mind, offering excellent recyclability and long-lasting performance. Available in tiles and sheets, our rubber flooring adapts easily to any design or function, making it ideal for spaces where other materials fall short. With over a hundred variations in color, design, and texture, our collection opens endless possibilities for creative, modern architectural designs."
+     ],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-10-wpc-decking.webp",
+      "alt": "WPC Decking"
+     },
+     "title": "WPC Decking",
+     "subtitle": "",
+     "text": [
+      "WPC (Wood Polymer Composite) is a unique blend of wood fibers and plastic that combines the natural look of wood with the durability and low maintenance of modern materials. At Live Arch Trading, we specialize in supplying premium WPC products tailored to meet your exact project requirements. Our range is ideal for decking, walkways, balconies, marinas, planters, fencing, and stairwells, offering long-lasting performance and aesthetic appeal. Made with a high percentage of recycled materials, our WPC collection is an eco-friendly, weather-resistant, and sustainable choice—perfect for both residential and commercial applications."
+     ],
+     "link": null
+    }
+   ]
+  }
+ ],
+ "description": "Elevate your interiors with Live Arch’s premium wooden flooring solutions, now available across Dubai. As a trusted flooring supplier in the UAE, we offer a…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-05-wooden-flooring.webp",
+   "alt": "Leading supplier for all kinds of Wooden, SPC/LVT, Engineered Flooring Solutions in Dubai."
+  },
+  {
+   "src": "/images/site/2025-05-lvt-flooring.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-05-engineered-flooring.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-05-floorwooden.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-05-woodenfloorings.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-05-flooring.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-05-floorings.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-05-flloorswooden.webp",
+   "alt": ""
+  }
+ ]
+}

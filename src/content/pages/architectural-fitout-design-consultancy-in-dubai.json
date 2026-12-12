@@ -1,0 +1,265 @@
+{
+ "id": "architectural-fitout-design-consultancy-in-dubai",
+ "path": "/architectural-fitout-design-consultancy-in-dubai/",
+ "type": "service",
+ "group": "laad",
+ "parent": null,
+ "order": 0,
+ "seoTitle": "LAAD - Live Arch",
+ "title": "LAAD",
+ "name": "LAAD — Architecture & Design",
+ "heroImage": {
+  "src": "/images/site/2026-05-whatsapp-image-2026-05-01-at-11-40-07-am.webp",
+  "alt": "LAAD"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "LAAD is a Architect and Design Consultancy company based in Dubai, and we handle everything from design to execution ourselves. We’ve got architects and interior designers in-house, so there’s no back and forth between different teams things stay clear and straightforward."
+    },
+    {
+     "type": "p",
+     "text": "We’ve worked on all kinds of spaces across the city. Some clients come to us for apartment renovations, others need help setting up offices or commercial spaces from scratch. Every project is different, and honestly, we treat it that way. We don’t push fixed styles or ready-made ideas we listen first, then build around what actually works for you."
+    },
+    {
+     "type": "p",
+     "text": "There’s also a bit of Italian influence in how we approach design mostly in the details, materials, and how a space feels when you use it day to day. Nothing over the top, just thoughtful choices that make a difference."
+    },
+    {
+     "type": "p",
+     "text": "If you’ve been thinking about doing something with your place in Dubai, you can start with a free design consultation. No pressure just a conversation to see what’s possible and whether we’re the right fit for you."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "prose",
+   "content": [],
+   "images": [
+    {
+     "src": "/images/site/2026-05-whatsapp-image-2026-05-01-at-11-55-00-am.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "/images/site/2026-04-architects-dubai-uae-1.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2026-04-flat-interior-designing-services.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2026-04-commercial-buildings-or-office-space-design-servies.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "title": "High quality Design professionals",
+   "content": [
+    {
+     "type": "p",
+     "text": "Everything we take on is done in line with UAE building rules — no shortcuts, no grey areas. It’s something most clients worry about, so we make sure it’s handled properly from day one."
+    },
+    {
+     "type": "p",
+     "text": "Our project team deals with all the paperwork and approvals. That includes planning submissions, permits, and whatever is required to get things moving legally in Dubai. You don’t have to run around figuring out approvals or chasing authorities — we take care of that side of things."
+    },
+    {
+     "type": "p",
+     "text": "Once the process starts, it’s pretty straightforward for you. From the first discussion to the final handover, we keep things organised and moving without unnecessary delays. The goal is simple — get your space done right, without making it complicated for you."
+    },
+    {
+     "type": "h",
+     "level": 4,
+     "text": "Guided by your lifestyle, we strive to create an exceptional experience — from the journey of realization to the pure enjoyment of living in a home designed exclusively for you"
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "cards",
+   "variant": "feature",
+   "title": "Our Services",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2026-04-architects-dubai-uae.webp",
+      "alt": "Architecture Design"
+     },
+     "title": "Architecture Design",
+     "subtitle": "",
+     "text": [
+      "LAAD a leading architectural design company, is known for our exceptional residential & Commercial designs. With a strong presence in Dubai & GCC"
+     ],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2026-04-commercial-buildings-or-office-space-design-servies.webp",
+      "alt": "Interior Design"
+     },
+     "title": "Interior Design",
+     "subtitle": "",
+     "text": [
+      "Understanding the unique needs of our clients in Dubai, our professional designers and architects collaborate to deliver stunning, modern interiors."
+     ],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2026-04-office-design1000x1000.webp",
+      "alt": "Approvals"
+     },
+     "title": "Approvals",
+     "subtitle": "",
+     "text": [
+      "LAAD APPROVALS Focuses on easing the process of obtaining approvals and permissions for any project."
+     ],
+     "link": null
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "content": [],
+   "images": [
+    {
+     "src": "/images/site/2026-04-approvals.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "title": "Why Clients Trust LAAD",
+   "content": [
+    {
+     "type": "p",
+     "text": "With a Foundation of Innovation & a Future-Oriented Approach, We Strive to Leave an Indelible Mark on Every Project We Undertake."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "features",
+   "items": [
+    {
+     "title": "Experience You Can Trust",
+     "text": [
+      "Over 15 years of industry expertise."
+     ],
+     "list": []
+    },
+    {
+     "title": "Client-Centric Approach",
+     "text": [
+      "We prioritize understanding your needs."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "content": [],
+   "images": [
+    {
+     "src": "/images/site/2026-04-architecture-dubai.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "items": [
+    {
+     "title": "Sustainability Focus",
+     "text": [
+      "Committed to eco-friendly practices."
+     ],
+     "list": []
+    },
+    {
+     "title": "Holistic Solutions",
+     "text": [
+      "End-to-end services from start to finish."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "title": "Discover the Art of Interior Transformation",
+   "content": [
+    {
+     "type": "p",
+     "text": "\"Our clients’ success stories inspire us every day. Here’s what they have to say about their experience working with us—real feedback from real people who trusted us with their goals.\""
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "quotes",
+   "items": [
+    {
+     "name": "Mehmet",
+     "quote": "Live-Arch completely transformed our villa renovation. Their garden layout and interior upgrades brought elegance and functionality to a new level. Highly recommended!"
+    },
+    {
+     "name": "Deepak Ahora",
+     "quote": "Working with Live-Arch was seamless from start to finish. They understood our lifestyle and delivered creative concepts that exceeded our expectations. Their attention to detail is impressive."
+    },
+    {
+     "name": "Colin & Elle",
+     "quote": "Live-Arch didn’t just design our project—they captured our vision. The team was responsive, thoughtful, and ensured every phase was handled professionally."
+    },
+    {
+     "name": "James B",
+     "quote": "From the moment we reached out to Live-Arch, we knew we were in good hands. They worked collaboratively, met deadlines, and delivered a beautiful result—guided with true craftsmanship."
+    }
+   ]
+  }
+ ],
+ "description": "LAAD is a Architect and Design Consultancy company based in Dubai, and we handle everything from design to execution ourselves. We’ve got architects and…",
+ "gallery": [
+  {
+   "src": "/images/site/2026-05-whatsapp-image-2026-05-01-at-11-40-07-am.webp",
+   "alt": "LAAD"
+  },
+  {
+   "src": "/images/site/2026-05-whatsapp-image-2026-05-01-at-11-55-00-am.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2026-04-architects-dubai-uae-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2026-04-flat-interior-designing-services.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2026-04-commercial-buildings-or-office-space-design-servies.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2026-04-approvals.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2026-04-architecture-dubai.webp",
+   "alt": ""
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "sauna-steam-room-turnkey-project-in-duabi",
+ "path": "/sauna-steam-room-turnkey-project-in-duabi/",
+ "type": "service",
+ "group": "residential",
+ "parent": "/residential-amenities-in-dubai-uae/",
+ "order": 4,
+ "seoTitle": "Sauna - Live Arch",
+ "title": "Custom Sauna Solutions in Dubai",
+ "name": "Sauna",
+ "heroImage": null,
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Live Arch transforms your wellness vision into reality with tailor-made sauna rooms designed to suit your space, style, and purpose. Whether for private residences, luxury hotels, corporate fitness centers, or upscale health clubs, our custom sauna solutions in Dubai are built to meet your unique requirements with precision and elegance."
+    },
+    {
+     "type": "p",
+     "text": "From sleek glass-panel sauna doors and windows to personalized bench configurations, we combine superior craftsmanship with innovative design to deliver bespoke sauna rooms that elevate both form and function. At Live Arch, we don’t just install saunas—we create immersive wellness environments."
+    },
+    {
+     "type": "p",
+     "text": "Our process is smooth and client-centric. Share your space dimensions, preferred door placements, and seating layout, and we’ll take care of the rest—from design to execution. Need expert advice? We offer free consultations, complete with C.A.D. drawings to help visualize your perfect sauna."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "cards",
+   "variant": "feature",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-05-sauna-heator1.webp",
+      "alt": "Sauna Heater"
+     },
+     "title": "Sauna Heater",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-wood.webp",
+      "alt": "Wooden Panels"
+     },
+     "title": "Wooden Panels",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-lighting.webp",
+      "alt": "Lighting Solutions"
+     },
+     "title": "Lighting Solutions",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "content": [],
+   "images": [
+    {
+     "src": "/images/site/2025-05-sauna.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "All Live Arch custom Saunas include:",
+   "items": [
+    {
+     "text": "Designed in the Dubai by Live Arch."
+    },
+    {
+     "text": "Interior walls and ceiling, cut-to-length tongue and groove, Nordic White Spruce (or other woods of your choice)"
+    },
+    {
+     "text": "All interior trim"
+    },
+    {
+     "text": "A genuine Puresteam heater, rocks and heater guard"
+    },
+    {
+     "text": "Custom benches, headrests and backrests."
+    },
+    {
+     "text": "Choose from wood Designed doors or All-Glass door."
+    },
+    {
+     "text": "Room light, wooden flooring, thermometer, and thermal insulation."
+    },
+    {
+     "text": "Sauna bucket, ladle and all hardware"
+    },
+    {
+     "text": "Choose from several interior options, and Four wood options: Finnish Spruce and Hemlock wood."
+    }
+   ]
+  }
+ ],
+ "description": "Live Arch transforms your wellness vision into reality with tailor-made sauna rooms designed to suit your space, style, and purpose. Whether for private…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-05-sauna.webp",
+   "alt": ""
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "luxury-home-amenities-kids-play-area-in-dubai",
+ "path": "/luxury-home-amenities-kids-play-area-in-dubai/",
+ "type": "service",
+ "group": "residential",
+ "parent": "/residential-amenities-in-dubai-uae/",
+ "order": 7,
+ "seoTitle": "Kids Play Area - Live Arch",
+ "title": "Inspiring Imagination: Bespoke Kids Playroom Interior Design in Dubai",
+ "name": "Kids Play Area",
+ "heroImage": {
+  "src": "/images/site/2025-05-kdis-room.webp",
+  "alt": "Inspiring Imagination: Bespoke Kids Playroom Interior Design in Dubai"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "In the delightful realm of childhood wonder, Live Arch has brought imagination to life with a thoughtfully designed Kids Playroom Interior Design and Fit-Out that goes far beyond conventional play areas. This isn’t just a room—it’s a vibrant, safe, and inspiring space where creativity flourishes and young minds explore freely."
+    },
+    {
+     "type": "p",
+     "text": "At Live Arch, we understand that a well-designed playroom is more than just bright colors and fun furniture—it’s a vital space that supports growth, curiosity, and learning. Our team works closely with parents, schools, and developers to design personalized environments that reflect each child’s needs, interests, and age group. Whether it’s for a private villa, nursery, or a community center, we ensure every project is safe, engaging, and built with premium materials."
+    },
+    {
+     "type": "p",
+     "text": "From themed interiors and interactive zones to smart storage and child-friendly finishes, our custom kids playroom interiors in Dubai are crafted with precision and care. We blend aesthetics with functionality, transforming ordinary rooms into joyful sanctuaries where memories are made."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "h",
+     "level": 5,
+     "text": "Designing Wonderland:"
+    },
+    {
+     "type": "p",
+     "title": "Kids Playroom Interior Design & Fit-Out by Live Arch",
+     "text": "At Live Arch, we believe childhood should be magical. That’s why our Kids Playroom Interior Design and Fit-Out services in Dubai are crafted to spark joy, nurture imagination, and bring little dreams to life. From the very first sketch to the finishing touches, we don’t just design playrooms—we create wonderlands where creativity knows no bounds."
+    },
+    {
+     "type": "h",
+     "level": 5,
+     "text": "Where Creativity Takes Flight:"
+    },
+    {
+     "type": "p",
+     "text": "Every corner of a Live Arch kids playroom is carefully planned and thoughtfully executed. Our designs transport children into whimsical worlds filled with color, character, and endless possibility. Whether it’s an undersea adventure, a jungle escape, or a futuristic play zone, each playroom is tailored to the personality, age, and interests of its young explorers."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-05-kids-room-design-in-dubai.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "items": [
+    {
+     "title": "Playful Elegance, Perfectly Balanced",
+     "text": [
+      "We seamlessly blend fun and sophistication, creating interiors that appeal to both children and adults alike. Vibrant colors, soft textures, and custom furniture come together in harmony, reflecting Live Arch’s design excellence while ensuring functionality, beauty, and playfulness coexist effortlessly."
+     ],
+     "list": []
+    },
+    {
+     "title": "Safe by Design",
+     "text": [
+      "Safety is at the heart of everything we do. Our team uses non-toxic, child-friendly materials, rounded corners, and ergonomic furnishings to ensure every space is both joyful and secure. Parents can relax, knowing their children are free to explore in an environment built with their well-being in mind."
+     ],
+     "list": []
+    },
+    {
+     "title": "A Space That Grows With Them",
+     "text": [
+      "Our kids playroom interiors are more than just spaces to play—they’re environments that support learning, interaction, and creative expression. Whether for private residences, nurseries, or community centers, each project is an investment in a child’s development and happiness."
+     ],
+     "list": []
+    },
+    {
+     "title": "Crafting Lasting Memories",
+     "text": [
+      "With every project, Live Arch continues to redefine what’s possible in children’s interior design. Our bespoke playroom fit-outs in Dubai aren’t just rooms—they’re places where laughter echoes, friendships bloom, and memories are made."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "variant": "feature",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-05-kids-gaming-room.webp",
+      "alt": "Gaming Room"
+     },
+     "title": "Gaming Room",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-kids-play-area.webp",
+      "alt": "Outdoor Play Area"
+     },
+     "title": "Outdoor Play Area",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-kids-room-gaming-equipments.webp",
+      "alt": "Gaming Equipment"
+     },
+     "title": "Gaming Equipment",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    }
+   ]
+  }
+ ],
+ "description": "In the delightful realm of childhood wonder, Live Arch has brought imagination to life with a thoughtfully designed Kids Playroom Interior Design and Fit-Out…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-05-kdis-room.webp",
+   "alt": "Inspiring Imagination: Bespoke Kids Playroom Interior Design in Dubai"
+  },
+  {
+   "src": "/images/site/2025-05-kids-room-design-in-dubai.webp",
+   "alt": ""
+  }
+ ]
+}

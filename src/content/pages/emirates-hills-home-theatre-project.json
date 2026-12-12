@@ -1,0 +1,144 @@
+{
+ "id": "emirates-hills-home-theatre-project",
+ "path": "/tp-portfolios/emirates-hills-home-theatre-project/",
+ "type": "project",
+ "seoTitle": "Emirates Hills Home Theatre Project - Live Arch",
+ "title": "Emirates Hills Home Theatre Project",
+ "name": "Emirates Hills Home Theatre Project",
+ "heroImage": {
+  "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-50-52-pm.webp",
+  "alt": "Emirates Hills Home Theatre Project"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "title": "Project Overview",
+   "content": [
+    {
+     "type": "p",
+     "text": "A private home theatre needs more than high-end equipment. It needs controlled acoustics, precise room geometry, and a design language that matches luxury living. Live Arch delivered a complete home theatre installation for a private villa in Emirates Hills, creating an immersive cinema experience inside one of Dubai’s most exclusive communities."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "prose",
+   "content": [],
+   "images": [
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-51-54-pm.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "title": "Scope of Work",
+   "items": [
+    {
+     "title": "Acoustic Room Design",
+     "text": [
+      "We shaped the acoustic envelope through wall treatment, bass management, reflection control, and balanced sound distribution. The result is a clean audio environment where every detail of the soundtrack comes through."
+     ],
+     "list": []
+    },
+    {
+     "title": "Advanced AV System",
+     "text": [
+      "The theatre runs a fully integrated AV setup including projection, surround sound, automation, and lighting control. The system is designed for zero lag, smooth visual performance, and theatre-grade sound depth."
+     ],
+     "list": []
+    },
+    {
+     "title": "Interior Finishing and Seating",
+     "text": [
+      "The space features a dark-tone theatre interior with premium finishes. Custom recliner seating offers comfort and viewing alignment. Lighting layers are designed to support the cinematic mood without glare."
+     ],
+     "list": []
+    },
+    {
+     "title": "Turnkey Execution",
+     "text": [
+      "From architectural detailing to final calibration, our team handled the entire process. Coordination with villa management ensured smooth integration with existing infrastructure and power systems."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-53-07-pm.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-50-44-pm.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-50-46-pm.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-51-03-pm.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-52-01-pm.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "items": [
+    {
+     "title": "The Result",
+     "text": [
+      "The home theatre feels like a private cinema: deep sound, clean visuals, and a refined atmosphere. It brings premium entertainment into the comfort of the villa, tailored for family viewing, movie nights, and exclusive screenings."
+     ],
+     "list": []
+    },
+    {
+     "title": "Why Live Arch",
+     "text": [
+      "This project highlights our expertise in private cinema rooms, acoustic theatre design, luxury AV installation, and turnkey residential projects across the UAE. We create immersive spaces that elevate the experience of home."
+     ],
+     "list": []
+    }
+   ]
+  }
+ ],
+ "description": "A private home theatre needs more than high-end equipment. It needs controlled acoustics, precise room geometry, and a design language that matches luxury…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-50-52-pm.webp",
+   "alt": "Emirates Hills Home Theatre Project"
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-51-54-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-53-07-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-50-44-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-50-46-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-51-03-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-52-01-pm.webp",
+   "alt": ""
+  }
+ ]
+}

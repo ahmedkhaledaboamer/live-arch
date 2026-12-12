@@ -1,0 +1,141 @@
+{
+ "id": "adnoc-auditorium-revamp-project-al-dana",
+ "path": "/tp-portfolios/adnoc-auditorium-revamp-project-al-dana/",
+ "type": "project",
+ "seoTitle": "ADNOC Auditorium Revamp Project – Al Dana - Live Arch",
+ "title": "ADNOC Auditorium Revamp Project – Al Dana",
+ "name": "ADNOC Auditorium Revamp Project – Al Dana",
+ "heroImage": {
+  "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-28-02-pm.webp",
+  "alt": "ADNOC Auditorium Revamp Project – Al Dana"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "title": "Project Overview",
+   "content": [
+    {
+     "type": "p",
+     "text": "Revamping an existing auditorium demands precision. Live Arch completed a full renovation of the ADNOC Al Dana Auditorium, transforming an aged facility into a modern, high-performance space built for corporate presentations, events, and leadership sessions."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "features",
+   "title": "Scope of Work",
+   "items": [
+    {
+     "title": "Acoustic Revamp and Treatment",
+     "text": [
+      "We redesigned the acoustic structure to deliver clear and balanced sound across the entire seating layout. The upgraded system supports speeches, panels, and multimedia presentations with controlled reverberation and improved clarity."
+     ],
+     "list": []
+    },
+    {
+     "title": "Interior Modernization",
+     "text": [
+      "The interior design carries a clean, contemporary look using premium finishes, new wall treatments, and refined detailing. The goal was simple: elevate the environment without disrupting the architectural character of the space."
+     ],
+     "list": []
+    },
+    {
+     "title": "AV System Upgrade",
+     "text": [
+      "The existing AV system was replaced with a fully integrated solution. High-definition projection, immersive sound, stage lighting, and central control systems now support a smoother event experience."
+     ],
+     "list": []
+    },
+    {
+     "title": "Auditorium Seating Refresh",
+     "text": [
+      "We upgraded the seating to ergonomic, high-comfort chairs with improved viewing angles and clean aisle flow. The layout supports corporate events and longer sessions without fatigue."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "content": [],
+   "images": [
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-27-58-pm.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-27-59-pm.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-28-05-pm.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-28-08-pm.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-28-12-pm.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-28-23-pm.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-28-18-pm.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-29-35-pm.webp",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "description": "Revamping an existing auditorium demands precision. Live Arch completed a full renovation of the ADNOC Al Dana Auditorium, transforming an aged facility into…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-28-02-pm.webp",
+   "alt": "ADNOC Auditorium Revamp Project – Al Dana"
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-27-58-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-27-59-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-28-05-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-28-08-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-28-12-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-28-23-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-28-18-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-29-35-pm.webp",
+   "alt": ""
+  }
+ ]
+}

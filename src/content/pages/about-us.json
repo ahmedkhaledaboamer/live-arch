@@ -1,0 +1,132 @@
+{
+ "id": "about-us",
+ "path": "/about-us/",
+ "type": "about",
+ "seoTitle": "About Us - Live Arch",
+ "title": "About Live Arch",
+ "name": "About Us",
+ "heroImage": {
+  "src": "/images/site/2025-09-whatsapp-image-2024-11-05-at-12-01-22-379961cb.webp",
+  "alt": "Turnkey Home Cinema Dubai: Bespoke Design & Solutions"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "where we bring your architectural dreams to life. Our dedicated team of professionals is passionate about designing spaces that not only meet your functional needs but also inspire and delight. With a commitment to innovation, sustainability, and excellence, we strive to create environments that are both beautiful and practical. At Livearch, we believe that every project is a unique opportunity to blend creativity with precision, resulting in spaces that stand the test of time. Join us on a journey to transform your vision into reality."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-09-whatsapp-image-2024-11-05-at-12-01-20-580168aa.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "variant": "tags",
+   "items": [
+    {
+     "text": "Our comprehensive approach allows our team to think on a grand scale and create projects in our distinctive style"
+    },
+    {
+     "text": "Guided by your lifestyle, we strive to create an exceptional experience — from the journey of realization to the pure enjoyment of living in a home designed exclusively for you"
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "title": "Every detail of your home is thoughtfully designed to enhance your way of living",
+   "content": [
+    {
+     "type": "p",
+     "text": "At Live Arch, we understand that exceptional spaces begin with a deep understanding of your lifestyle and aspirations. From the initial consultation to final delivery, your dedicated project manager will be by your side—ensuring clarity, comfort, and a smooth journey every step of the way."
+    },
+    {
+     "type": "p",
+     "text": "With a fully integrated approach, we oversee every phase of your home project—from initial concept to final execution—delivering a meticulously crafted living space that reflects your vision and prioritizes your comfort."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-10-dedicated-home-theater-solution.webp",
+     "alt": "Custom 4K Audio/Visual Engineering"
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Live Arch’s distinctive design language is known worldwide—where bold forms, curated palettes, and immersive lighting redefine modern living, turning spaces into iconic statements."
+    },
+    {
+     "type": "h",
+     "level": 3,
+     "text": "Today, Live Arch brings together a team of over 200 professionals, united by a shared philosophy and a commitment to creating your dream home"
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-05-live6.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "title": "Discover the Art of Interior Transformation",
+   "content": [
+    {
+     "type": "p",
+     "text": "\"Our clients’ success stories inspire us every day. Here’s what they have to say about their experience working with us—real feedback from real people who trusted us with their goals.\""
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "quotes",
+   "items": [
+    {
+     "name": "Mehmet",
+     "quote": "Live-Arch completely transformed our villa renovation. Their garden layout and interior upgrades brought elegance and functionality to a new level. Highly recommended!"
+    },
+    {
+     "name": "Deepak Ahora",
+     "quote": "Working with Live-Arch was seamless from start to finish. They understood our lifestyle and delivered creative concepts that exceeded our expectations. Their attention to detail is impressive."
+    },
+    {
+     "name": "Colin & Elle",
+     "quote": "Live-Arch didn’t just design our project—they captured our vision. The team was responsive, thoughtful, and ensured every phase was handled professionally."
+    },
+    {
+     "name": "James B",
+     "quote": "From the moment we reached out to Live-Arch, we knew we were in good hands. They worked collaboratively, met deadlines, and delivered a beautiful result—guided with true craftsmanship."
+    }
+   ]
+  }
+ ],
+ "description": "where we bring your architectural dreams to life. Our dedicated team of professionals is passionate about designing spaces that not only meet your functional…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-09-whatsapp-image-2024-11-05-at-12-01-22-379961cb.webp",
+   "alt": "Turnkey Home Cinema Dubai: Bespoke Design & Solutions"
+  },
+  {
+   "src": "/images/site/2025-09-whatsapp-image-2024-11-05-at-12-01-20-580168aa.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-10-dedicated-home-theater-solution.webp",
+   "alt": "Custom 4K Audio/Visual Engineering"
+  },
+  {
+   "src": "/images/site/2025-05-live6.webp",
+   "alt": ""
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "binghati-wpc-cladding-project",
+ "path": "/tp-portfolios/binghati-wpc-cladding-project/",
+ "type": "project",
+ "seoTitle": "Binghati - WPC Cladding Project - Live Arch",
+ "title": "Binghati - WPC Cladding Project",
+ "name": "Binghati - WPC Cladding Project",
+ "heroImage": {
+  "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-5-54-34-pm.webp",
+  "alt": "Binghati - WPC Cladding Project"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "title": "WPC Cladding Project – Binghati",
+   "content": [
+    {
+     "type": "p",
+     "text": "Binghati wanted a façade solution that delivers visual impact, long-term durability, and low maintenance. Live Arch completed a full WPC cladding installation engineered for the UAE climate, adding a warm architectural finish to the exterior envelope."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-5-54-35-pm.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-5-54-34-pm-1-1.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "title": "Scope of Work",
+   "items": [
+    {
+     "title": "WPC Cladding Design and Execution",
+     "text": [
+      "We designed a clean, modern cladding pattern using high-grade WPC panels. The finish blends wood tones with contemporary lines, creating a strong visual identity across the building façade."
+     ],
+     "list": []
+    },
+    {
+     "title": "Weather-Resistant Installation",
+     "text": [
+      "Every panel is installed with precision fasteners, thermal spacing, and moisture control detailing. The system is built to handle heavy sun exposure, humidity, and dust without fading or warping."
+     ],
+     "list": []
+    },
+    {
+     "title": "Sustainable Material Choice",
+     "text": [
+      "Wood-plastic composite brings the best of both worlds. It offers the look of natural wood with recycled content, reduced maintenance, and a longer lifecycle. The material supports Binghati’s goal for greener architecture."
+     ],
+     "list": []
+    },
+    {
+     "title": "Minimal Maintenance, Maximum Impact",
+     "text": [
+      "The chosen WPC finish ensures color stability and surface protection, cutting down on future repainting or refinishing costs. It’s efficient, durable, and tailored for high-traffic residential living."
+     ],
+     "list": []
+    },
+    {
+     "title": "The Result",
+     "text": [
+      "The new façade stands out with clean geometry and a warm tone that elevates the overall architecture. The project shows how smart material choices can improve aesthetics while keeping performance at the core."
+     ],
+     "list": []
+    },
+    {
+     "title": "Why It Works",
+     "text": [
+      "This installation reflects Live Arch’s approach to luxury façade systems, WPC cladding solutions, and turnkey exterior contracting. Our team aligns design with engineering to deliver value over time."
+     ],
+     "list": []
+    }
+   ]
+  }
+ ],
+ "description": "Binghati wanted a façade solution that delivers visual impact, long-term durability, and low maintenance. Live Arch completed a full WPC cladding…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-5-54-34-pm.webp",
+   "alt": "Binghati - WPC Cladding Project"
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-5-54-35-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-5-54-34-pm-1-1.webp",
+   "alt": ""
+  }
+ ]
+}

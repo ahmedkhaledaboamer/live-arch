@@ -1,0 +1,168 @@
+{
+ "id": "wpc-pergola-yas-acres-abu-dhabi",
+ "path": "/tp-portfolios/wpc-pergola-yas-acres-abu-dhabi/",
+ "type": "project",
+ "seoTitle": "WPC pergola Yas Acres, Abu Dhabi - Live Arch",
+ "title": "WPC pergola Yas Acres, Abu Dhabi",
+ "name": "WPC pergola Yas Acres, Abu Dhabi",
+ "heroImage": {
+  "src": "/images/site/2026-01-whatsapp-image-2026-01-15-at-6-18-45-pm.webp",
+  "alt": "WPC pergola Yas Acres, Abu Dhabi"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "ul",
+     "items": [
+      {
+       "title": "Location",
+       "text": "Yas Acres, Abu Dhabi"
+      },
+      {
+       "title": "Project Type",
+       "text": "Luxury Residential Outdoor Feature"
+      },
+      {
+       "title": "Status",
+       "text": "Completed & Handed Over"
+      }
+     ]
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "features",
+   "items": [
+    {
+     "title": "Project Overview",
+     "text": [
+      "A bespoke WPC pergola installation at Yas Acres, Abu Dhabi, designed to elevate the outdoor living experience while meeting the highest standards of durability and aesthetics. The project demanded precision detailing, material excellence, and a finish that aligned with the architectural language of a premium residential community."
+     ],
+     "list": []
+    },
+    {
+     "title": "Client Requirement",
+     "text": [
+      "The client sought a modern, low-maintenance pergola solution that could withstand Abu Dhabi’s climate without compromising on visual appeal. The structure needed to integrate seamlessly with the existing landscape and villa design, delivering both functionality and refined elegance."
+     ],
+     "list": []
+    },
+    {
+     "title": "Our Approach",
+     "text": [
+      "We managed the project end to end, beginning with design coordination to ensure alignment with architectural drawings and site conditions. Custom fabrication of the WPC pergola was carried out using high-quality materials selected for their weather resistance, structural stability, and long-term performance.",
+      "Installation was executed by experienced teams with close attention to alignment, joint detailing, and surface finish. Every phase was monitored to ensure strict adherence to project specifications and quality benchmarks."
+     ],
+     "list": []
+    },
+    {
+     "title": "Materials & Craftsmanship",
+     "text": [],
+     "list": [
+      "Premium-grade WPC (Wood Plastic Composite)",
+      "UV and moisture-resistant for long-term outdoor performance",
+      "Clean-lined profiles for a contemporary architectural finish",
+      "Minimal maintenance with lasting aesthetic value"
+     ]
+    },
+    {
+     "title": "Project Outcome",
+     "text": [
+      "The completed pergola delivers a refined outdoor space that enhances both usability and visual appeal. The structure blends effortlessly with the surrounding environment while offering durability suited for harsh weather conditions.",
+      "The project was completed on schedule and handed over successfully, meeting all technical, aesthetic, and quality expectations."
+     ],
+     "list": []
+    },
+    {
+     "title": "Results",
+     "text": [],
+     "list": [
+      "Seamless integration with luxury residential architecture",
+      "High durability and weather resistance",
+      "Premium finish with minimal maintenance requirements",
+      "Client satisfaction and successful final handover"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "/images/site/2026-01-whatsapp-image-2026-01-15-at-6-18-48-pm-1.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2026-01-whatsapp-image-2026-01-15-at-6-18-48-pm.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2026-01-whatsapp-image-2026-01-15-at-6-18-47-pm.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2026-01-whatsapp-image-2026-01-15-at-6-18-46-pm.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2026-01-whatsapp-image-2026-01-15-at-6-18-45-pm-1.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "title": "Services Delivered",
+   "content": [
+    {
+     "type": "ul",
+     "items": [
+      {
+       "text": "WPC Pergola Design Coordination"
+      },
+      {
+       "text": "Custom Fabrication"
+      },
+      {
+       "text": "Precision Installation"
+      },
+      {
+       "text": "Quality Inspection & Project Handover"
+      }
+     ]
+    }
+   ],
+   "images": []
+  }
+ ],
+ "description": "",
+ "gallery": [
+  {
+   "src": "/images/site/2026-01-whatsapp-image-2026-01-15-at-6-18-45-pm.webp",
+   "alt": "WPC pergola Yas Acres, Abu Dhabi"
+  },
+  {
+   "src": "/images/site/2026-01-whatsapp-image-2026-01-15-at-6-18-48-pm-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2026-01-whatsapp-image-2026-01-15-at-6-18-48-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2026-01-whatsapp-image-2026-01-15-at-6-18-47-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2026-01-whatsapp-image-2026-01-15-at-6-18-46-pm.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2026-01-whatsapp-image-2026-01-15-at-6-18-45-pm-1.webp",
+   "alt": ""
+  }
+ ]
+}

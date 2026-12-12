@@ -1,0 +1,70 @@
+{
+ "id": "podcast-rooms-designers-in-dubai",
+ "path": "/podcast-rooms-designers-in-dubai/",
+ "type": "service",
+ "group": "commercial",
+ "parent": "/commercial-amenities/",
+ "order": 2,
+ "seoTitle": "Podcast Rooms - Live Arch",
+ "title": "Custom Podcast Studio Design & Construction in Dubai",
+ "name": "Podcast Rooms",
+ "heroImage": {
+  "src": "/images/site/2025-05-podcast-room.webp",
+  "alt": "Custom Podcast Studio Design & Construction in Dubai"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Live Arch Silent Pods are innovative, soundproof workstations designed to deliver peace, privacy, and productivity in today’s fast-paced environments. Whether you’re working in a busy office, co-working space, or open-plan layout, these modern pods offer a distraction-free zone with acoustic insulation and ergonomic comfort. Thoughtfully crafted for professionals who need quiet to concentrate, Live Arch Silent Pods enhance focus, support well-being, and optimize space efficiency—making them an ideal solution for noise-sensitive work environments in Dubai and beyond."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "cards",
+   "variant": "feature",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-05-podcast-acoustical.webp",
+      "alt": "Acoustic Solutions"
+     },
+     "title": "Acoustic Solutions",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-climate-control.webp",
+      "alt": "Climate & Comfort Features"
+     },
+     "title": "Climate & Comfort Features",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-lighting-podcast.webp",
+      "alt": "Lighting & Visual Design"
+     },
+     "title": "Lighting & Visual Design",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    }
+   ]
+  }
+ ],
+ "description": "Live Arch Silent Pods are innovative, soundproof workstations designed to deliver peace, privacy, and productivity in today’s fast-paced environments.…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-05-podcast-room.webp",
+   "alt": "Custom Podcast Studio Design & Construction in Dubai"
+  }
+ ]
+}

@@ -1,0 +1,790 @@
+[
+ {
+  "id": "home",
+  "path": "/",
+  "type": "home",
+  "seoTitle": "Home - Live Arch",
+  "title": "Luxury Amenities in Dubai",
+  "name": "Home",
+  "heroImage": {
+   "src": "/images/site/2025-05-livearch-h1-scaled.webp",
+   "alt": "Luxury Amenities in Dubai"
+  },
+  "description": "Live Arch is a trusted name in luxury amenities, offering bespoke solutions that transform ordinary spaces into extraordinary lifestyle experiences.…"
+ },
+ {
+  "id": "about-us",
+  "path": "/about-us/",
+  "type": "about",
+  "seoTitle": "About Us - Live Arch",
+  "title": "About Live Arch",
+  "name": "About Us",
+  "heroImage": {
+   "src": "/images/site/2025-09-whatsapp-image-2024-11-05-at-12-01-22-379961cb.webp",
+   "alt": "Turnkey Home Cinema Dubai: Bespoke Design & Solutions"
+  },
+  "description": "where we bring your architectural dreams to life. Our dedicated team of professionals is passionate about designing spaces that not only meet your functional…"
+ },
+ {
+  "id": "residential-amenities-in-dubai-uae",
+  "path": "/residential-amenities-in-dubai-uae/",
+  "type": "hub",
+  "group": "residential",
+  "seoTitle": "Residential Amenities - Live Arch",
+  "title": "Live Arch Luxury Amenities – Luxury Residential Amenities Solutions in Dubai & UAE",
+  "name": "Residential Amenities",
+  "heroImage": {
+   "src": "/images/site/2025-10-home-theatre-design.webp",
+   "alt": "Luxury Theater Design Selection"
+  },
+  "description": "Luxury amenities today are not just about adding expensive features to a space. They are about creating an experience that people can feel the moment they…"
+ },
+ {
+  "id": "home-gym-turnkey-in-dubai",
+  "path": "/home-gym-turnkey-in-dubai/",
+  "type": "service",
+  "group": "residential",
+  "parent": "/residential-amenities-in-dubai-uae/",
+  "order": 1,
+  "seoTitle": "Home GYM Turnkey - Live Arch",
+  "title": "Elevate Your Wellness Lifestyle with a Custom Home Gym in Dubai",
+  "name": "Home Gym",
+  "heroImage": {
+   "src": "/images/site/2025-05-livear2.webp",
+   "alt": "Elevate Your Wellness Lifestyle with a Custom Home Gym in Dubai"
+  },
+  "description": "Step into the energetic spirit of Dubai, a city where innovation meets luxury, and everyday living is anything but ordinary. At Live Arch, we’ve seen a…"
+ },
+ {
+  "id": "swimming-pool-construction-in-dubai",
+  "path": "/swimming-pool-construction-in-dubai/",
+  "type": "service",
+  "group": "residential",
+  "parent": "/residential-amenities-in-dubai-uae/",
+  "order": 2,
+  "seoTitle": "Swimming Pool - Live Arch",
+  "title": "Best Swimming Pool Contractors Company in Dubai, UAE",
+  "name": "Swimming Pool",
+  "heroImage": {
+   "src": "/images/site/2025-05-swimmingpooldesign.webp",
+   "alt": "Best Swimming Pool Contractors Company in Dubai, UAE"
+  },
+  "description": "At Live Arch, we specialize in the design, construction, and maintenance of luxury swimming pools that transform outdoor spaces into elegant and refreshing…"
+ },
+ {
+  "id": "jacuzzi-in-dubai",
+  "path": "/jacuzzi-in-dubai/",
+  "type": "service",
+  "group": "residential",
+  "parent": "/residential-amenities-in-dubai-uae/",
+  "order": 3,
+  "seoTitle": "Jacuzzi - Hot Bath - Live Arch",
+  "title": "Transform Your Home into a Private Wellness Sanctuary with a Bespoke Jacuzzi",
+  "name": "Jacuzzi & Hot Bath",
+  "heroImage": {
+   "src": "/images/site/2025-05-jacuzzi.webp",
+   "alt": "Transform Your Home into a Private Wellness Sanctuary with a Bespoke Jacuzzi"
+  },
+  "description": "Imagine stepping into your own luxurious private retreat, where tranquility meets sophistication—right in the heart of your home. At Live Arch, we bring that…"
+ },
+ {
+  "id": "sauna-steam-room-turnkey-project-in-duabi",
+  "path": "/sauna-steam-room-turnkey-project-in-duabi/",
+  "type": "service",
+  "group": "residential",
+  "parent": "/residential-amenities-in-dubai-uae/",
+  "order": 4,
+  "seoTitle": "Sauna - Live Arch",
+  "title": "Custom Sauna Solutions in Dubai",
+  "name": "Sauna",
+  "heroImage": null,
+  "description": "Live Arch transforms your wellness vision into reality with tailor-made sauna rooms designed to suit your space, style, and purpose. Whether for private…"
+ },
+ {
+  "id": "home-spa-turnkey-in-dubai",
+  "path": "/home-spa-turnkey-in-dubai/",
+  "type": "service",
+  "group": "residential",
+  "parent": "/residential-amenities-in-dubai-uae/",
+  "order": 5,
+  "seoTitle": "Home SPA - Live Arch",
+  "title": "Home Spa Solution in Dubai",
+  "name": "Home Spa",
+  "heroImage": {
+   "src": "/images/site/2025-05-home-spa-turnkey-project.webp",
+   "alt": "Home Spa Solution in Dubai"
+  },
+  "description": "At Live Arch Contracting, we believe a spa is more than just a space — it’s a sanctuary of relaxation, wellness, and luxury. The interior design of your spa…"
+ },
+ {
+  "id": "steam-room",
+  "path": "/steam-room/",
+  "type": "service",
+  "group": "residential",
+  "parent": "/residential-amenities-in-dubai-uae/",
+  "order": 6,
+  "seoTitle": "Steam Room - Live Arch",
+  "title": "Elevate Your Wellness Lifestyle with a Custom Steam Room in Dubai",
+  "name": "Steam Room",
+  "heroImage": null,
+  "description": "Dubai’s skyline is a global symbol of luxury, innovation, and architectural excellence—and the same standards apply to steam room construction across the…"
+ },
+ {
+  "id": "luxury-home-amenities-kids-play-area-in-dubai",
+  "path": "/luxury-home-amenities-kids-play-area-in-dubai/",
+  "type": "service",
+  "group": "residential",
+  "parent": "/residential-amenities-in-dubai-uae/",
+  "order": 7,
+  "seoTitle": "Kids Play Area - Live Arch",
+  "title": "Inspiring Imagination: Bespoke Kids Playroom Interior Design in Dubai",
+  "name": "Kids Play Area",
+  "heroImage": {
+   "src": "/images/site/2025-05-kdis-room.webp",
+   "alt": "Inspiring Imagination: Bespoke Kids Playroom Interior Design in Dubai"
+  },
+  "description": "In the delightful realm of childhood wonder, Live Arch has brought imagination to life with a thoughtfully designed Kids Playroom Interior Design and Fit-Out…"
+ },
+ {
+  "id": "commercial-amenities",
+  "path": "/commercial-amenities/",
+  "type": "hub",
+  "group": "commercial",
+  "seoTitle": "Commercial Amenities - Live Arch",
+  "title": "Live Arch Luxury Amenities – Commercial Amenities Solutions in Dubai & UAE",
+  "name": "Commercial Amenities",
+  "heroImage": {
+   "src": "/images/site/2025-12-booth-1-1024x597-1.webp",
+   "alt": "Live Arch Luxury Amenities – Commercial Amenities Solutions in Dubai & UAE"
+  },
+  "description": "Commercial amenities today are not just about setting up a functional space and calling it done. In real-world projects, the expectation is much higher.…"
+ },
+ {
+  "id": "flooring-solutions-in-dubai",
+  "path": "/flooring-solutions-in-dubai/",
+  "type": "service",
+  "group": "commercial",
+  "parent": "/commercial-amenities/",
+  "order": 0,
+  "seoTitle": "Flooring Solutions - Live Arch",
+  "title": "Leading supplier for all kinds of Wooden, SPC/LVT, Engineered Flooring Solutions in Dubai.",
+  "name": "Flooring Solutions",
+  "heroImage": {
+   "src": "/images/site/2025-05-wooden-flooring.webp",
+   "alt": "Leading supplier for all kinds of Wooden, SPC/LVT, Engineered Flooring Solutions in Dubai."
+  },
+  "description": "Elevate your interiors with Live Arch’s premium wooden flooring solutions, now available across Dubai. As a trusted flooring supplier in the UAE, we offer a…"
+ },
+ {
+  "id": "office-silent-pods-in-dubai",
+  "path": "/office-silent-pods-in-dubai/",
+  "type": "service",
+  "group": "commercial",
+  "parent": "/commercial-amenities/",
+  "order": 1,
+  "seoTitle": "Silent Pods - Live Arch",
+  "title": "Silent Pod in Dubai",
+  "name": "Office Silent Pods",
+  "heroImage": {
+   "src": "/images/site/2025-05-office-slient-pods.webp",
+   "alt": "Silent Pod in Dubai"
+  },
+  "description": "Live Arch Silent Pods are innovative, soundproof workstations designed to deliver peace, privacy, and productivity in today’s fast-paced environments.…"
+ },
+ {
+  "id": "podcast-rooms-designers-in-dubai",
+  "path": "/podcast-rooms-designers-in-dubai/",
+  "type": "service",
+  "group": "commercial",
+  "parent": "/commercial-amenities/",
+  "order": 2,
+  "seoTitle": "Podcast Rooms - Live Arch",
+  "title": "Custom Podcast Studio Design & Construction in Dubai",
+  "name": "Podcast Rooms",
+  "heroImage": {
+   "src": "/images/site/2025-05-podcast-room.webp",
+   "alt": "Custom Podcast Studio Design & Construction in Dubai"
+  },
+  "description": "Live Arch Silent Pods are innovative, soundproof workstations designed to deliver peace, privacy, and productivity in today’s fast-paced environments.…"
+ },
+ {
+  "id": "gaming-centre-designers-in-dubai",
+  "path": "/gaming-centre-designers-in-dubai/",
+  "type": "service",
+  "group": "commercial",
+  "parent": "/commercial-amenities/",
+  "order": 3,
+  "seoTitle": "Gaming Centre - Live Arch",
+  "title": "Luxury Gaming Room Design & Fit-Out Services in Dubai",
+  "name": "Gaming Centre",
+  "heroImage": {
+   "src": "/images/site/2025-05-gaming-centre.webp",
+   "alt": "Luxury Gaming Room Design & Fit-Out Services in Dubai"
+  },
+  "description": "A well-crafted gaming room is more than just a source of entertainment—it’s a personalized sanctuary where passion meets performance. At Live Arch, we…"
+ },
+ {
+  "id": "sports-turnkey-companies-in-dubai",
+  "path": "/sports-turnkey-companies-in-dubai/",
+  "type": "service",
+  "group": "commercial",
+  "parent": "/commercial-amenities/",
+  "order": 4,
+  "seoTitle": "Sports Turnkey - Live Arch",
+  "title": "Custom Sports & Leisure Space Design & Build in Dubai",
+  "name": "Sports Turnkey",
+  "heroImage": {
+   "src": "/images/site/2025-05-sports-turneky-project.webp",
+   "alt": "Custom Sports & Leisure Space Design & Build in Dubai"
+  },
+  "description": "At Live Arch, we specialize in providing high-quality sports flooring solutions in Dubai, designed to support athletes in delivering their best performance.…"
+ },
+ {
+  "id": "auditorium-turnkey-projects-designers-in-dubai",
+  "path": "/auditorium-turnkey-projects-designers-in-dubai/",
+  "type": "service",
+  "group": "commercial",
+  "parent": "/commercial-amenities/",
+  "order": 5,
+  "seoTitle": "Auditorium Turnkey - Live Arch",
+  "title": "Get Started with Live Arch – Your Auditorium Consultancy Partner in Dubai",
+  "name": "Auditorium Turnkey",
+  "heroImage": {
+   "src": "/images/site/2025-05-al-yasmina-british-school-aldar1.webp",
+   "alt": "Get Started with Live Arch – Your Auditorium Consultancy Partner in Dubai"
+  },
+  "description": "At Live Arch – Auditorium Consultancy in Dubai, UAE, we specialize in creating world-class theaters and auditoriums that deliver an unforgettable experience…"
+ },
+ {
+  "id": "kef-speakers-in-dubai",
+  "path": "/kef-speakers-in-dubai/",
+  "type": "brand",
+  "group": "brands",
+  "parent": null,
+  "order": 0,
+  "seoTitle": "KEF Speaker - Live Arch",
+  "title": "KEF Speaker",
+  "name": "KEF",
+  "heroImage": {
+   "src": "/images/site/2025-11-kef-4bb9a3fc-7c81-497d-b675-1c98.webp",
+   "alt": "KEF Speaker"
+  },
+  "description": "KEF, short for Kent Engineering and Foundry, began with Raymond Cooke’s obsession with pure sound and his drive to build something better than anything on…"
+ },
+ {
+  "id": "waterfall-audio-in-dubai",
+  "path": "/waterfall-audio-in-dubai/",
+  "type": "brand",
+  "group": "brands",
+  "parent": null,
+  "order": 1,
+  "seoTitle": "Waterfall Audio - Live Arch",
+  "title": "Waterfall Audio",
+  "name": "Waterfall Audio",
+  "heroImage": {
+   "src": "/images/site/2025-12-images-4.webp",
+   "alt": "Waterfall Audio"
+  },
+  "description": "Waterfall Audio stands at the intersection of high-fidelity sound and architectural beauty. Known worldwide for its signature glass speakers, the brand…"
+ },
+ {
+  "id": "genelec-suppliers-in-dubai",
+  "path": "/genelec-suppliers-in-dubai/",
+  "type": "brand",
+  "group": "brands",
+  "parent": null,
+  "order": 2,
+  "seoTitle": "Genelec - Live Arch",
+  "title": "Genelec",
+  "name": "Genelec",
+  "heroImage": {
+   "src": "/images/site/2025-12-genelec-logo.webp",
+   "alt": "Genelec"
+  },
+  "description": "Experience sound with exceptional clarity, accuracy, and power through GENELEC loudspeakers, professionally calibrated and fine-tuned by MKB Bespoke Audio to…"
+ },
+ {
+  "id": "acoustics-products-in-dubai",
+  "path": "/acoustics-products-in-dubai/",
+  "type": "hub",
+  "group": "acoustics",
+  "seoTitle": "Acoustics Products - Live Arch",
+  "title": "Live Arch Luxury Amenities – Premium Acoustic Solutions in Dubai & UAE",
+  "name": "Acoustics Products",
+  "heroImage": {
+   "src": "/images/site/2026-04-acoustics-solution-in-dubai.webp",
+   "alt": "Live Arch Luxury Amenities – Premium Acoustic Solutions in Dubai & UAE"
+  },
+  "description": "If you’ve ever walked into a space where the echo hits you immediately, or where outside noise just won’t stay out, you already know how important acoustics…"
+ },
+ {
+  "id": "auditorium-acoustics",
+  "path": "/auditorium-acoustics/",
+  "type": "service",
+  "group": "acoustics",
+  "parent": "/acoustics-products-in-dubai/",
+  "order": 0,
+  "seoTitle": "Auditorium Acoustics - Live Arch",
+  "title": "Live Arch Auditorium Acoustics",
+  "name": "Auditorium Acoustics",
+  "heroImage": {
+   "src": "/images/site/2025-12-izmh-mott-haven-21200-int-auditorium-2-ppt.webp",
+   "alt": "Live Arch Auditorium Acoustics"
+  },
+  "description": "Live Arch Auditorium’s acoustic solution is carefully engineered to address the unique challenges that these large spaces present. From controlling echoes…"
+ },
+ {
+  "id": "wall-acoustics",
+  "path": "/wall-acoustics/",
+  "type": "service",
+  "group": "acoustics",
+  "parent": "/acoustics-products-in-dubai/",
+  "order": 1,
+  "seoTitle": "WALL ACOUSTICS - Live Arch",
+  "title": "Wall Acoustics Live Arch Luxury Amenities: Enhancing Sound Quality in Your Space",
+  "name": "Wall Acoustics",
+  "heroImage": {
+   "src": "/images/site/2025-12-new-project-2022-10-29t134040-164-1024x567-1.webp",
+   "alt": "Wall Acoustics Live Arch Luxury Amenities: Enhancing Sound Quality in Your Space"
+  },
+  "description": "In the vibrant landscape of the UAE, where cultural diversity and technological advancements converge, the importance of wall acoustics cannot be overstated.…"
+ },
+ {
+  "id": "ceiling-acoustics",
+  "path": "/ceiling-acoustics/",
+  "type": "service",
+  "group": "acoustics",
+  "parent": "/acoustics-products-in-dubai/",
+  "order": 2,
+  "seoTitle": "Ceiling Acoustics - Live Arch",
+  "title": "Ceiling Acoustics - Live Arch Luxury Amenities",
+  "name": "Ceiling Acoustics",
+  "heroImage": {
+   "src": "/images/site/2025-12-izmh-mott-haven-21200-int-auditorium-2-ppt.webp",
+   "alt": "Ceiling Acoustics - Live Arch Luxury Amenities"
+  },
+  "description": "Live Arch Luxury Amenities specializes in ceiling acoustic solutions. With noise pollution becoming a growing concern in various settings, we offer premium…"
+ },
+ {
+  "id": "theater-acoustics",
+  "path": "/theater-acoustics/",
+  "type": "service",
+  "group": "acoustics",
+  "parent": "/acoustics-products-in-dubai/",
+  "order": 3,
+  "seoTitle": "THEATER ACOUSTICS - Live Arch",
+  "title": "Theater Acoustics No:1 Sound proofing Providers",
+  "name": "Theater Acoustics",
+  "heroImage": {
+   "src": "/images/site/2025-12-izmh-mott-haven-21200-int-auditorium-2-ppt.webp",
+   "alt": "Theater Acoustics No:1 Sound proofing Providers"
+  },
+  "description": "At Live Arch Luxury Amenities we are one of the most skilled theatre acoustic suppliers and providers in GCC. We provide you with soundproof wall panels with…"
+ },
+ {
+  "id": "pet-acoustic-panels",
+  "path": "/pet-acoustic-panels/",
+  "type": "service",
+  "group": "acoustics",
+  "parent": "/acoustics-products-in-dubai/",
+  "order": 4,
+  "seoTitle": "PET ACOUSTIC PANELS - Live Arch",
+  "title": "The Best PET Panels Suppliers in UAE , GCC, Saudi Arabia, Africa",
+  "name": "PET Acoustic Panels",
+  "heroImage": {
+   "src": "/images/site/2025-12-pet-acoustics-001.webp",
+   "alt": "The Best PET Panels Suppliers in UAE , GCC, Saudi Arabia, Africa"
+  },
+  "description": "Live Arch is a leading supplier of acoustic PET panels across the UAE, GCC, and Saudi Arabia. These panels are designed to enhance acoustic performance by…"
+ },
+ {
+  "id": "stretch-ceiling",
+  "path": "/stretch-ceiling/",
+  "type": "service",
+  "group": "acoustics",
+  "parent": "/acoustics-products-in-dubai/",
+  "order": 5,
+  "seoTitle": "Stretch Ceiling - Live Arch",
+  "title": "Stretch Ceiling Solutions: Live Arch Luxury Amenities in Dubai, UAE, GCC, and Africa",
+  "name": "Stretch Ceiling",
+  "heroImage": {
+   "src": "/images/site/2025-12-tym-the-holladay-cinema-02-slide.webp",
+   "alt": "Home theater soundproofing and room-within-a-room build Palm Jumeirah Dubai"
+  },
+  "description": "Live Arch is a trusted leader in providing high-quality stretch ceiling solutions for residential, commercial, and hospitality spaces across Dubai, UAE, GCC…"
+ },
+ {
+  "id": "silent-pods",
+  "path": "/silent-pods/",
+  "type": "service",
+  "group": "acoustics",
+  "parent": "/acoustics-products-in-dubai/",
+  "order": 6,
+  "seoTitle": "Silent pods - Live Arch",
+  "title": "Live Arch Silent Pods: Ultimate Soundproof Solutions for Every Space",
+  "name": "Silent Pods",
+  "heroImage": {
+   "src": "/images/site/2025-12-booth-1-1024x597-1.webp",
+   "alt": "Live Arch Silent Pods: Ultimate Soundproof Solutions for Every Space"
+  },
+  "description": "Live Arch is a leading provider of silent pod solutions, catering to the growing demand for noise-free environments in Dubai, UAE, GCC, Africa, and beyond.…"
+ },
+ {
+  "id": "mlv-mass-loaded-vinyl",
+  "path": "/mlv-mass-loaded-vinyl/",
+  "type": "service",
+  "group": "acoustics",
+  "parent": "/acoustics-products-in-dubai/",
+  "order": 7,
+  "seoTitle": "MLV (MASS LOADED VINYL) - Live Arch",
+  "title": "MASS LOADED VINYL : MLV (SOUND PROOF)| Premium Mass Loaded Vinyl Wall Treatment UAE",
+  "name": "MLV (Mass Loaded Vinyl)",
+  "heroImage": {
+   "src": "/images/site/2025-12-brightbinder-57706-an-image-representing-mass-loaded-vinyl-mlv-cdb401a9-bddb-4645-80cb-4cdcc59f94bc-1-1024x574-1.webp",
+   "alt": "MASS LOADED VINYL : MLV (SOUND PROOF)| Premium Mass Loaded Vinyl Wall Treatment UAE"
+  },
+  "description": "Live Arch is a leading supplier of Mass Loaded Vinyl (MLV) in the UAE, GCC, and Saudi Arabia. MLV is a high-density material designed to provide superior…"
+ },
+ {
+  "id": "architectural-fitout-design-consultancy-in-dubai",
+  "path": "/architectural-fitout-design-consultancy-in-dubai/",
+  "type": "service",
+  "group": "laad",
+  "parent": null,
+  "order": 0,
+  "seoTitle": "LAAD - Live Arch",
+  "title": "LAAD",
+  "name": "LAAD — Architecture & Design",
+  "heroImage": {
+   "src": "/images/site/2026-05-whatsapp-image-2026-05-01-at-11-40-07-am.webp",
+   "alt": "LAAD"
+  },
+  "description": "LAAD is a Architect and Design Consultancy company based in Dubai, and we handle everything from design to execution ourselves. We’ve got architects and…"
+ },
+ {
+  "id": "projects",
+  "path": "/projects/",
+  "type": "projects",
+  "seoTitle": "Projects - Live Arch",
+  "title": "Our Latest Projects",
+  "name": "Projects",
+  "heroImage": {
+   "src": "/images/site/2026-01-whatsapp-image-2026-01-15-at-6-18-45-pm.webp",
+   "alt": "Our Latest Projects"
+  },
+  "description": ""
+ },
+ {
+  "id": "blog",
+  "path": "/blog/",
+  "type": "blog",
+  "seoTitle": "Blog - Live Arch",
+  "title": "Design First, Absorb Second",
+  "name": "Blog",
+  "heroImage": null,
+  "description": "Design First, Absorb Second Why Aesthetics Now Drive Acoustic Specification There was a time when acoustic treatment was the thing you added after the design…"
+ },
+ {
+  "id": "contact",
+  "path": "/contact/",
+  "type": "contact",
+  "seoTitle": "Contact - Live Arch",
+  "title": "Enter You Personal Details",
+  "name": "Contact",
+  "heroImage": null,
+  "description": "Discussion of the project does not oblige you to anything: we will tell you about ourselves and options for implementing your ideas, and you will decide on…"
+ },
+ {
+  "id": "emirates-hills-home-theatre-project",
+  "path": "/tp-portfolios/emirates-hills-home-theatre-project/",
+  "type": "project",
+  "seoTitle": "Emirates Hills Home Theatre Project - Live Arch",
+  "title": "Emirates Hills Home Theatre Project",
+  "name": "Emirates Hills Home Theatre Project",
+  "heroImage": {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-50-52-pm.webp",
+   "alt": "Emirates Hills Home Theatre Project"
+  },
+  "description": "A private home theatre needs more than high-end equipment. It needs controlled acoustics, precise room geometry, and a design language that matches luxury…"
+ },
+ {
+  "id": "al-yasmina-british-school-project",
+  "path": "/tp-portfolios/al-yasmina-british-school-project/",
+  "type": "project",
+  "seoTitle": "AL YASMINA BRITISH SCHOOL - Live Arch",
+  "title": "Al Yasmina British School",
+  "name": "Al Yasmina British School",
+  "heroImage": {
+   "src": "/images/site/al-yasmina-british-school-aldar1-rfezl8jdqpkswaqbdt0c3rmahuimeaua7xrshhxijo.webp",
+   "alt": "AL YASMINA BRITISH SCHOOL - ALDAR1"
+  },
+  "description": "A school auditorium has to deliver clarity, comfort, and a strong stage presence. Live Arch completed a full turnkey auditorium solution for Al Yasmina…"
+ },
+ {
+  "id": "multipurpose-hall-north-gate-british-school",
+  "path": "/tp-portfolios/multipurpose-hall-north-gate-british-school/",
+  "type": "project",
+  "seoTitle": "NORTH GATE BRITISH SCHOOL - Live Arch",
+  "title": "North Gate British School",
+  "name": "North Gate British School",
+  "heroImage": {
+   "src": "/images/site/2025-05-north-gate-british-school.webp",
+   "alt": "North Gate British School"
+  },
+  "description": "A multipurpose hall needs to handle everything from assemblies to cultural events without missing a beat. Live Arch delivered a full turnkey solution for…"
+ },
+ {
+  "id": "wpc-decking-nikki-beach-pearl-jumeriah",
+  "path": "/tp-portfolios/wpc-decking-nikki-beach-pearl-jumeriah/",
+  "type": "project",
+  "seoTitle": "NIKKI BEACH PEARL JUMEIRAH - Live Arch",
+  "title": "Nikki Beach Pearl Jumeirah",
+  "name": "Nikki Beach Pearl Jumeirah",
+  "heroImage": {
+   "src": "/images/site/2025-05-wpc-decking-nikki-beach-pearl-jumeriah.webp",
+   "alt": "Nikki Beach Pearl Jumeirah"
+  },
+  "description": "Outdoor decking at a beach club needs to handle heavy foot traffic, sun exposure, and a salty atmosphere without losing its look. Live Arch completed a full…"
+ },
+ {
+  "id": "adnoc-auditorium-revamp-project-al-dana",
+  "path": "/tp-portfolios/adnoc-auditorium-revamp-project-al-dana/",
+  "type": "project",
+  "seoTitle": "ADNOC Auditorium Revamp Project – Al Dana - Live Arch",
+  "title": "ADNOC Auditorium Revamp Project – Al Dana",
+  "name": "ADNOC Auditorium Revamp Project – Al Dana",
+  "heroImage": {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-28-02-pm.webp",
+   "alt": "ADNOC Auditorium Revamp Project – Al Dana"
+  },
+  "description": "Revamping an existing auditorium demands precision. Live Arch completed a full renovation of the ADNOC Al Dana Auditorium, transforming an aged facility into…"
+ },
+ {
+  "id": "binghati-wpc-cladding-project",
+  "path": "/tp-portfolios/binghati-wpc-cladding-project/",
+  "type": "project",
+  "seoTitle": "Binghati - WPC Cladding Project - Live Arch",
+  "title": "Binghati - WPC Cladding Project",
+  "name": "Binghati - WPC Cladding Project",
+  "heroImage": {
+   "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-5-54-34-pm.webp",
+   "alt": "Binghati - WPC Cladding Project"
+  },
+  "description": "Binghati wanted a façade solution that delivers visual impact, long-term durability, and low maintenance. Live Arch completed a full WPC cladding…"
+ },
+ {
+  "id": "gems-school-of-research-and-innovation",
+  "path": "/tp-portfolios/gems-school-of-research-and-innovation/",
+  "type": "project",
+  "seoTitle": "GEMS School of Research and Innovation - Live Arch",
+  "title": "GEMS School of Research and Innovation",
+  "name": "GEMS School of Research and Innovation",
+  "heroImage": {
+   "src": "/images/site/2025-11-whatsapp-image-2025-11-15-at-18-33-35-f4b1e201.webp",
+   "alt": "GEMS School of Research and Innovation"
+  },
+  "description": "Here’s the thing: educational spaces demand more than good looks. They need clarity, comfort, and performance. The new Auditorium at GEMS School of Research…"
+ },
+ {
+  "id": "wpc-pergola-yas-acres-abu-dhabi",
+  "path": "/tp-portfolios/wpc-pergola-yas-acres-abu-dhabi/",
+  "type": "project",
+  "seoTitle": "WPC pergola Yas Acres, Abu Dhabi - Live Arch",
+  "title": "WPC pergola Yas Acres, Abu Dhabi",
+  "name": "WPC pergola Yas Acres, Abu Dhabi",
+  "heroImage": {
+   "src": "/images/site/2026-01-whatsapp-image-2026-01-15-at-6-18-45-pm.webp",
+   "alt": "WPC pergola Yas Acres, Abu Dhabi"
+  },
+  "description": ""
+ },
+ {
+  "id": "music-room-acoustic-cloud-ceiling-project-emirates-school-al-barsha",
+  "path": "/tp-portfolios/music-room-acoustic-cloud-ceiling-project-emirates-school-al-barsha/",
+  "type": "project",
+  "seoTitle": "Music Room & Acoustic Cloud Ceiling Project – Emirates School, Al Barsha - Live Arch",
+  "title": "Music Room & Acoustic Cloud Ceiling Project – Emirates School, Al Barsha",
+  "name": "Music Room & Acoustic Cloud Ceiling Project – Emirates School, Al Barsha",
+  "heroImage": {
+   "src": "/images/site/2025-12-whatsapp-image-2025-11-09-at-4-59-28-am-2.webp",
+   "alt": "Music Room & Acoustic Cloud Ceiling Project – Emirates School, Al Barsha"
+  },
+  "description": ""
+ },
+ {
+  "id": "yas-acres-project-for-gcl-company-pergolla-work-abudhabi",
+  "path": "/tp-portfolios/yas-acres-project-for-gcl-company-pergolla-work-abudhabi/",
+  "type": "project",
+  "seoTitle": "Yas Acres project for GCL company - Pergola work - Abu Dhabi - Live Arch",
+  "title": "Yas Acres project for GCL company - Pergola work - Abu Dhabi",
+  "name": "Yas Acres project for GCL company - Pergola work - Abu Dhabi",
+  "heroImage": {
+   "src": "/images/site/2025-12-whatsapp-image-2025-11-09-at-5-06-40-am.webp",
+   "alt": "Yas Acres project for GCL company - Pergola work - Abu Dhabi"
+  },
+  "description": "What this really means is outdoor living can look elegant without compromising durability. Live Arch completed a full aluminium pergola installation at Yas…"
+ },
+ {
+  "id": "design-first-absorb-second",
+  "path": "/design-first-absorb-second/",
+  "type": "post",
+  "seoTitle": "Design First, Absorb Second - Live Arch",
+  "title": "Design First, Absorb Second",
+  "name": "Design First, Absorb Second",
+  "heroImage": {
+   "src": "/images/site/2026-07-live3.webp",
+   "alt": "Home Cinema Design"
+  },
+  "description": "There was a time when acoustic treatment was the thing you added after the design was finished — a grey panel bolted to a wall once someone complained about…"
+ },
+ {
+  "id": "sports-turnkey-solutions-in-dubai",
+  "path": "/sports-turnkey-solutions-in-dubai/",
+  "type": "post",
+  "seoTitle": "Sports Turnkey Solutions in Dubai - Live Arch",
+  "title": "Sports Turnkey Solutions in Dubai",
+  "name": "Sports Turnkey Solutions in Dubai",
+  "heroImage": {
+   "src": "/images/site/2026-07-live-arch-6.webp",
+   "alt": "Sports Turnkey"
+  },
+  "description": "Dubai is a city that takes performance seriously. From world-class stadiums to private athletic facilities in luxury residences, the demand for…"
+ },
+ {
+  "id": "dream-kids-play-areas-for-luxury-living-in-dubai",
+  "path": "/dream-kids-play-areas-for-luxury-living-in-dubai/",
+  "type": "post",
+  "seoTitle": "Dream Kids Play Areas for Luxury Living in Dubai - Live Arch",
+  "title": "Dream Kids Play Areas for Luxury Living in Dubai",
+  "name": "Dream Kids Play Areas for Luxury Living in Dubai",
+  "heroImage": {
+   "src": "/images/site/2026-07-live-arch-1.webp",
+   "alt": "Dream Kids Play Areas for Luxury Living in Dubai"
+  },
+  "description": "Every home tells a story, and for families across Dubai, that story now includes a dedicated space where children can imagine, explore, and grow. At Live…"
+ },
+ {
+  "id": "live-arch-redefining-luxury-living-and-commercial-excellence-in-dubai",
+  "path": "/live-arch-redefining-luxury-living-and-commercial-excellence-in-dubai/",
+  "type": "post",
+  "seoTitle": "Live Arch: Redefining Luxury Living and Commercial Excellence in Dubai - Live Arch",
+  "title": "Live Arch: Redefining Luxury Living and Commercial Excellence in Dubai",
+  "name": "Live Arch: Redefining Luxury Living and Commercial Excellence in Dubai",
+  "heroImage": {
+   "src": "/images/site/2026-04-negotiation.webp",
+   "alt": "Live Arch: Redefining Luxury Living and Commercial Excellence in Dubai"
+  },
+  "description": "In a city defined by architectural marvels, Live Arch stands at the forefront of innovation. We specialize in transforming ordinary spaces into extraordinary…"
+ },
+ {
+  "id": "what-is-new-in-bespoke-home-cinema-systems-in-dubai-for-2026",
+  "path": "/what-is-new-in-bespoke-home-cinema-systems-in-dubai-for-2026/",
+  "type": "post",
+  "seoTitle": "What Is New in Bespoke Home Cinema Systems in Dubai for 2026 - Live Arch",
+  "title": "What Is New in Bespoke Home Cinema Systems in Dubai for 2026",
+  "name": "What Is New in Bespoke Home Cinema Systems in Dubai for 2026",
+  "heroImage": {
+   "src": "/images/site/2025-12-starry-sky-ceilings-home-theater-1024x672-1.webp",
+   "alt": "What Is New in Bespoke Home Cinema Systems in Dubai for 2026"
+  },
+  "description": "Dubai has always been one step ahead of the rest of the world. This is especially true when it comes to luxury home entertainment. With global technology…"
+ },
+ {
+  "id": "best-swimming-pool-contractors-in-dubai-turning-dream-pools-into-reality",
+  "path": "/best-swimming-pool-contractors-in-dubai-turning-dream-pools-into-reality/",
+  "type": "post",
+  "seoTitle": "Swimming Pool Contractors in Dubai - Live Arch",
+  "title": "Best Swimming Pool Contractors in Dubai: Turning Dream Pools into Reality",
+  "name": "Swimming Pool Contractors in Dubai",
+  "heroImage": {
+   "src": "/images/site/2025-05-livearch-h1.webp",
+   "alt": "Best Swimming Pool Contractors in Dubai: Turning Dream Pools into Reality"
+  },
+  "description": "Dubai is known for luxury living, elegant architecture, and world-class outdoor spaces. In a city where design and quality matter, having a beautifully…"
+ },
+ {
+  "id": "the-ultimate-guide-to-luxury-home-cinema-in-dubai-engineering-excellence-with-live-arch",
+  "path": "/the-ultimate-guide-to-luxury-home-cinema-in-dubai-engineering-excellence-with-live-arch/",
+  "type": "post",
+  "seoTitle": "The Ultimate Guide to Luxury Home Cinema in Dubai: Engineering Excellence with Live Arch - Live Arch",
+  "title": "The Ultimate Guide to Luxury Home Cinema in Dubai: Engineering Excellence with Live Arch",
+  "name": "The Ultimate Guide to Luxury Home Cinema in Dubai: Engineering Excellence with Live Arch",
+  "heroImage": {
+   "src": "/images/site/2026-02-chatgpt-image-feb-6-2026-01-23-27-pm.webp",
+   "alt": "Home Cinema Dubai"
+  },
+  "description": "In the modern landscape of Dubai’s luxury real estate, a private cinema is no longer just an optional add-on. For homeowners in prestigious communities like…"
+ },
+ {
+  "id": "bespoke-sauna-solutions-crafted-for-dubais-elite-lifestyles",
+  "path": "/bespoke-sauna-solutions-crafted-for-dubais-elite-lifestyles/",
+  "type": "post",
+  "seoTitle": "Bespoke Sauna Solutions Crafted for Dubai’s Elite Lifestyles - Live Arch",
+  "title": "Bespoke Sauna Solutions Crafted for Dubai’s Elite Lifestyles",
+  "name": "Bespoke Sauna Solutions Crafted for Dubai’s Elite Lifestyles",
+  "heroImage": {
+   "src": "/images/site/2026-02-sauna-live-feb4.webp",
+   "alt": "Bespoke Sauna Solutions Crafted for Dubai’s Elite Lifestyles"
+  },
+  "description": "Dubai’s elite lifestyle is defined by exclusivity, comfort, and thoughtfully designed wellness spaces. In modern luxury homes, wellness amenities are no…"
+ },
+ {
+  "id": "step-into-style-premium-flooring-solutions-for-modern-spaces",
+  "path": "/step-into-style-premium-flooring-solutions-for-modern-spaces/",
+  "type": "post",
+  "seoTitle": "Step Into Style: Premium Flooring Solutions for Modern Spaces - Live Arch",
+  "title": "Step Into Style: Premium Flooring Solutions for Modern Spaces",
+  "name": "Step Into Style: Premium Flooring Solutions for Modern Spaces",
+  "heroImage": {
+   "src": "/images/site/2026-01-fooring-in-dubai-livearch.webp",
+   "alt": "Step Into Style: Premium Flooring Solutions for Modern Spaces"
+  },
+  "description": "In modern interior design, flooring plays a much larger role than it once did. It is no longer treated as a background element but as a defining feature that…"
+ },
+ {
+  "id": "home-theater-installation-in-dubai-transform-your-entertainment-experience",
+  "path": "/home-theater-installation-in-dubai-transform-your-entertainment-experience/",
+  "type": "post",
+  "seoTitle": "Home Theater Installation in Dubai: Transform Your Entertainment Experience - Live Arch",
+  "title": "Home Theater Installation in Dubai: Transform Your Entertainment Experience",
+  "name": "Home Theater Installation in Dubai: Transform Your Entertainment Experience",
+  "heroImage": null,
+  "description": "Upgrade your home entertainment with professional home theater installation in Dubai. Our team delivers custom solutions that bring cinema-quality audio and…"
+ },
+ {
+  "id": "bespoke-home-cinema-systems-in-dubai-redefining-luxury-entertainment-at-home",
+  "path": "/bespoke-home-cinema-systems-in-dubai-redefining-luxury-entertainment-at-home/",
+  "type": "post",
+  "seoTitle": "bespoke home cinema systems in Dubai - Live Arch",
+  "title": "Home Cinema Systems in Dubai: Redefining Luxury Entertainment at Home",
+  "name": "bespoke home cinema systems in Dubai",
+  "heroImage": null,
+  "description": "Luxury living in Dubai continues to evolve rapidly. Today, entertainment extends beyond large televisions and basic sound systems. Homeowners now prefer…"
+ },
+ {
+  "id": "create-your-dream-wellness-space-with-custom-saunas-in-dubai",
+  "path": "/create-your-dream-wellness-space-with-custom-saunas-in-dubai/",
+  "type": "post",
+  "seoTitle": "Custom sauna solutions - Live Arch",
+  "title": "Create Your Dream Wellness Space with Custom Saunas in Dubai",
+  "name": "Custom sauna solutions",
+  "heroImage": null,
+  "description": "Today, it feels great to create an own wellness zone. Calm is what people desire. People desire equilibrium. Individuals desire seclusion. Custom sauna…"
+ },
+ {
+  "id": "home-cinema-designers-in-dubai",
+  "path": "/home-cinema-designers-in-dubai/",
+  "type": "service",
+  "group": "residential",
+  "parent": "/residential-amenities-in-dubai-uae/",
+  "order": 0,
+  "seoTitle": "Home Cinema - Live Arch",
+  "title": "Premium Home Cinema & Luxury Home Theater Solutions in Dubai",
+  "name": "Home Cinema",
+  "heroImage": {
+   "src": "/images/site/2025-09-home-theater-in-duabi.webp",
+   "alt": "Premium Home Cinema & Luxury Home Theater Solutions in Dubai"
+  },
+  "description": "Live Arch is a premier home cinema design company in Dubai. We provide bespoke turnkey solutions for elite residential villas. Specifically, we specialize in…"
+ }
+]

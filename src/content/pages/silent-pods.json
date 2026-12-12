@@ -1,0 +1,135 @@
+{
+ "id": "silent-pods",
+ "path": "/silent-pods/",
+ "type": "service",
+ "group": "acoustics",
+ "parent": "/acoustics-products-in-dubai/",
+ "order": 6,
+ "seoTitle": "Silent pods - Live Arch",
+ "title": "Live Arch Silent Pods: Ultimate Soundproof Solutions for Every Space",
+ "name": "Silent Pods",
+ "heroImage": {
+  "src": "/images/site/2025-12-booth-1-1024x597-1.webp",
+  "alt": "Live Arch Silent Pods: Ultimate Soundproof Solutions for Every Space"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Live Arch is a leading provider of silent pod solutions, catering to the growing demand for noise-free environments in Dubai, UAE, GCC, Africa, and beyond. With modern workplaces, co-working spaces, and public areas becoming increasingly noisy, silent pods have emerged as the ultimate solution for creating personal, soundproof spaces. Designed to blend functionality with aesthetics, Live Arch silent pods are ideal for enhancing productivity, privacy, and focus in any setting. Whether you’re looking to elevate your office space with premium soundproof booths, enhance privacy in public areas, or create peaceful workspaces at home, Live Arch provides the perfect solution. Known for their superior noise isolation and sleek design, these Silent Pods are the top choice for those seeking private, distraction-free spaces. From single pods to large, customizable designs, Live Arch soundproof solutions cater to a wide range of needs, ensuring comfort and privacy without compromising on style."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "/images/site/2025-12-images-37-1.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-duo-pod-silentpod-1.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-meeting-pod-silentpod-1.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-gamers-pod-1.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-meditation-pod-1.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-influencer-pod-1-1.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Live Arch Luxury Amenities Silent Pods are the best soundproof solutions in the market, offering top-quality, noise isolation, and privacy for various settings. Whether you’re working in a corporate office, co-working space, or at home, Live Arch Silent Pods provide a perfect retreat for focus, confidential conversations, and stress-free relaxation. Known for their sleek design and superior acoustic technology, these pods cater to individuals and teams alike, with single, double, and large pod options available."
+    },
+    {
+     "type": "p",
+     "text": "The demand for these silent pods is growing rapidly in the UAE, with their innovative features making them a popular choice for modern offices, airports, and public spaces. With competitive pricing and customization options, Live Arch remains a leader in providing the best Silent Pods in the market."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2026-06-silent-pod-company-in-dubai.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Advanced Soundproofing Technology",
+     "a": "Silent pods from Live Arch are built with state-of-the-art soundproofing materials, ensuring maximum noise reduction for optimal privacy and focus."
+    },
+    {
+     "q": "Modular and Portable Design",
+     "a": "Designed for flexibility, these pods are easy to assemble, disassemble, and relocate, making them ideal for dynamic work environments."
+    },
+    {
+     "q": "Ventilation and Lighting Integration",
+     "a": "Each pod is equipped with advanced ventilation systems and energy-efficient LED lighting to provide comfort and functionality."
+    },
+    {
+     "q": "Customization Options",
+     "a": "Clients can choose from a variety of sizes, designs, and finishes, ensuring the pods seamlessly fit their space and aesthetic preferences."
+    },
+    {
+     "q": "Smart Features",
+     "a": "Live Arch silent pods come with optional smart features, including motion sensors, USB charging ports, and Wi-Fi connectivity, creating a fully equipped space for modern needs."
+    }
+   ]
+  }
+ ],
+ "description": "Live Arch is a leading provider of silent pod solutions, catering to the growing demand for noise-free environments in Dubai, UAE, GCC, Africa, and beyond.…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-12-booth-1-1024x597-1.webp",
+   "alt": "Live Arch Silent Pods: Ultimate Soundproof Solutions for Every Space"
+  },
+  {
+   "src": "/images/site/2025-12-images-37-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-duo-pod-silentpod-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-meeting-pod-silentpod-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-gamers-pod-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-meditation-pod-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-influencer-pod-1-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2026-06-silent-pod-company-in-dubai.webp",
+   "alt": ""
+  }
+ ]
+}

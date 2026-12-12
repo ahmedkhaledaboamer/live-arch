@@ -1,0 +1,89 @@
+{
+ "id": "gaming-centre-designers-in-dubai",
+ "path": "/gaming-centre-designers-in-dubai/",
+ "type": "service",
+ "group": "commercial",
+ "parent": "/commercial-amenities/",
+ "order": 3,
+ "seoTitle": "Gaming Centre - Live Arch",
+ "title": "Luxury Gaming Room Design & Fit-Out Services in Dubai",
+ "name": "Gaming Centre",
+ "heroImage": {
+  "src": "/images/site/2025-05-gaming-centre.webp",
+  "alt": "Luxury Gaming Room Design & Fit-Out Services in Dubai"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "A well-crafted gaming room is more than just a source of entertainment—it’s a personalized sanctuary where passion meets performance. At Live Arch, we specialize in luxury gaming room interior design in Dubai, creating immersive environments tailored to meet the needs of both casual and professional gamers. As a leading gaming room designer in Dubai, Live Arch transforms ordinary spaces into extraordinary gaming havens. We combine aesthetic elegance with cutting-edge technology to bring your vision to life—whether you’re seeking a sleek modern look or a fully themed setup."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Our expert gaming room interior designers in Dubai pay meticulous attention to every detail. From ergonomic gaming chairs and dynamic ambient lighting to advanced acoustic treatments and high-performance audiovisual systems, we ensure your gaming experience is optimized for comfort, immersion, and style."
+    },
+    {
+     "type": "p",
+     "text": "At Live Arch, we’re known as a trusted gaming room design company in Dubai for a reason. Our designs emphasize smart functionality—integrating seamless cable management systems, customized gaming storage solutions, and clean layouts that keep your space organized and clutter-free."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-05-gaming-room-design-dubai.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "Premium Gaming Room Designer in Dubai"
+    },
+    {
+     "type": "p",
+     "text": "Our team understands the delicate balance between design and technology. We engineer each space with enhanced soundproofing, airflow systems, and lighting design to elevate your overall experience. Whether you’re building a home gaming lounge or a high-performance eSports setup, we create spaces that inspire and energize."
+    },
+    {
+     "type": "p",
+     "text": "If you’re searching for the best gaming room interior design in Dubai, look no further than Live Arch. We work closely with you throughout every stage—from concept development to final execution—ensuring a seamless and exciting transformation of your gaming environment."
+    },
+    {
+     "type": "p",
+     "text": "Bring your ultimate gaming space to life with Live Arch. Contact us today to schedule a consultation and take the first step toward a bespoke gaming room that blends performance, comfort, and visual appeal."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-05-gaming-room-designers-dubai.webp",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "description": "A well-crafted gaming room is more than just a source of entertainment—it’s a personalized sanctuary where passion meets performance. At Live Arch, we…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-05-gaming-centre.webp",
+   "alt": "Luxury Gaming Room Design & Fit-Out Services in Dubai"
+  },
+  {
+   "src": "/images/site/2025-05-gaming-room-design-dubai.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-05-gaming-room-designers-dubai.webp",
+   "alt": ""
+  }
+ ]
+}

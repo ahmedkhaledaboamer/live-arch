@@ -1,0 +1,94 @@
+{
+ "id": "al-yasmina-british-school-project",
+ "path": "/tp-portfolios/al-yasmina-british-school-project/",
+ "type": "project",
+ "seoTitle": "AL YASMINA BRITISH SCHOOL - Live Arch",
+ "title": "Al Yasmina British School",
+ "name": "Al Yasmina British School",
+ "heroImage": {
+  "src": "/images/site/al-yasmina-british-school-aldar1-rfezl8jdqpkswaqbdt0c3rmahuimeaua7xrshhxijo.webp",
+  "alt": "AL YASMINA BRITISH SCHOOL - ALDAR1"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "title": "Al Yasmina British School – Auditorium Project",
+   "content": [
+    {
+     "type": "p",
+     "text": "A school auditorium has to deliver clarity, comfort, and a strong stage presence. Live Arch completed a full turnkey auditorium solution for Al Yasmina British School, transforming the space into a high-performance venue for student events, cultural programs, and presentations."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "prose",
+   "content": [],
+   "images": [
+    {
+     "src": "/images/site/2025-05-al-yasmina-british-school-aldar.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "features",
+   "title": "Scope of Work",
+   "items": [
+    {
+     "title": "Acoustic Design and Treatment",
+     "text": [
+      "We developed an acoustic strategy that balances speech intelligibility and music performance. The treatment reduces echo and unwanted reflections, creating a clean sound field across the entire seating layout."
+     ],
+     "list": []
+    },
+    {
+     "title": "Interior Finishing",
+     "text": [
+      "The interior follows a modern academic design language with clean geometry, warm textures, and premium finishes. Every detail aligns with the school’s identity while keeping the focus on the stage."
+     ],
+     "list": []
+    },
+    {
+     "title": "Integrated AV System",
+     "text": [
+      "The space now includes a fully integrated AV system built for multi-format use: high-definition projection, stage lighting, surround audio, and centralized control for smooth event management."
+     ],
+     "list": []
+    },
+    {
+     "title": "Auditorium Seating",
+     "text": [
+      "We installed ergonomic seating with optimized sightlines and comfortable spacing. The layout supports long programs and helps the audience stay engaged."
+     ],
+     "list": []
+    },
+    {
+     "title": "The Result",
+     "text": [
+      "The new auditorium stands as a flagship space inside Al Yasmina British School. It feels refined, balanced, and ready for all kinds of events. Students and faculty benefit from a professional environment that enhances learning and performance."
+     ],
+     "list": []
+    },
+    {
+     "title": "Why Live Arch",
+     "text": [
+      "This project reflects our approach to auditorium design, acoustic engineering, turnkey AV solutions, and educational interior execution across the UAE. We create inspiring environments where students learn, perform, and grow."
+     ],
+     "list": []
+    }
+   ]
+  }
+ ],
+ "description": "A school auditorium has to deliver clarity, comfort, and a strong stage presence. Live Arch completed a full turnkey auditorium solution for Al Yasmina…",
+ "gallery": [
+  {
+   "src": "/images/site/al-yasmina-british-school-aldar1-rfezl8jdqpkswaqbdt0c3rmahuimeaua7xrshhxijo.webp",
+   "alt": "AL YASMINA BRITISH SCHOOL - ALDAR1"
+  },
+  {
+   "src": "/images/site/2025-05-al-yasmina-british-school-aldar.webp",
+   "alt": ""
+  }
+ ]
+}

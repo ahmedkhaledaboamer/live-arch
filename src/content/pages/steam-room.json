@@ -1,0 +1,98 @@
+{
+ "id": "steam-room",
+ "path": "/steam-room/",
+ "type": "service",
+ "group": "residential",
+ "parent": "/residential-amenities-in-dubai-uae/",
+ "order": 6,
+ "seoTitle": "Steam Room - Live Arch",
+ "title": "Elevate Your Wellness Lifestyle with a Custom Steam Room in Dubai",
+ "name": "Steam Room",
+ "heroImage": null,
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Dubai’s skyline is a global symbol of luxury, innovation, and architectural excellence—and the same standards apply to steam room construction across the city. At Live Arch, we understand that building a steam room in Dubai isn’t just about installing equipment; it’s about creating a private wellness sanctuary that reflects the sophistication and lifestyle of its owner."
+    },
+    {
+     "type": "p",
+     "text": "Our steam room construction services in Dubai are tailored to meet the needs of both residential and commercial clients who demand the highest levels of comfort, performance, and aesthetics. From initial design to final execution, we focus on every detail—carefully engineering humidity control, insulation, and ventilation systems to suit the UAE’s unique climate conditions while ensuring energy efficiency and long-term durability."
+    },
+    {
+     "type": "p",
+     "text": "Whether it’s a luxury villa, spa, hotel, or wellness center, we bring your vision to life with custom steam room designs that merge functionality with indulgent style. Using premium materials, cutting-edge technology, and refined craftsmanship, our team delivers bespoke steam rooms in the UAE that offer both relaxation and rejuvenation."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Experience the pinnacle of relaxation with Lifeclass Design steam rooms, a collection born from the vision of renowned Italian designers. These steam rooms seamlessly fuse timeless elegance with modern innovation—featuring exquisite finishes, vibrant colors, and ergonomic design that transforms any space into a private sanctuary."
+    },
+    {
+     "type": "p",
+     "text": "Each unit is a testament to Italian craftsmanship and contemporary luxury, offering not just aesthetic appeal but also unmatched functionality. Whether you’re seeking serenity after a long day or enhancing your wellness routine, our premium home steam rooms deliver a tailored, immersive experience."
+    },
+    {
+     "type": "p",
+     "text": "At LifeclassGulf, we bring the spa to you with customizable steam room solutions that cater to your space, style, and comfort needs. Designed for villas, apartments, and wellness spaces across the UAE, our steam rooms turn your home into a rejuvenating oasis of calm and indulgence."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-05-steam-room1.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "variant": "feature",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-05-steam-room-control-panel.webp",
+      "alt": "Control Panel"
+     },
+     "title": "Control Panel",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-steam-room-control.webp",
+      "alt": "Steam Generators"
+     },
+     "title": "Steam Generators",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-insulation-material.webp",
+      "alt": "Insulation Materials"
+     },
+     "title": "Insulation Materials",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    }
+   ]
+  }
+ ],
+ "description": "Dubai’s skyline is a global symbol of luxury, innovation, and architectural excellence—and the same standards apply to steam room construction across the…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-05-steam-room1.webp",
+   "alt": ""
+  }
+ ]
+}

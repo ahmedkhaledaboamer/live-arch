@@ -1,0 +1,79 @@
+{
+ "id": "pet-acoustic-panels",
+ "path": "/pet-acoustic-panels/",
+ "type": "service",
+ "group": "acoustics",
+ "parent": "/acoustics-products-in-dubai/",
+ "order": 4,
+ "seoTitle": "PET ACOUSTIC PANELS - Live Arch",
+ "title": "The Best PET Panels Suppliers in UAE , GCC, Saudi Arabia, Africa",
+ "name": "PET Acoustic Panels",
+ "heroImage": {
+  "src": "/images/site/2025-12-pet-acoustics-001.webp",
+  "alt": "The Best PET Panels Suppliers in UAE , GCC, Saudi Arabia, Africa"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Live Arch is a leading supplier of acoustic PET panels across the UAE, GCC, and Saudi Arabia. These panels are designed to enhance acoustic performance by reducing noise and echo in various environments, making them ideal for offices, homes, theaters, and public spaces. We are the Best PET Acoustic Panel Suppliers in UAE.Made from eco-friendly polyester fibers, acoustic PET panels provide both soundproofing and aesthetic appeal. Live Arch Luxury Amenities offers a range of customizable solutions to meet different acoustic needs, delivering high-quality products and expert installation services across the region.Whether it’s a corporate boardroom, a vibrant co-working space, or a cozy home theater, PET acoustic panels by Live Arch Luxury Amenities deliver unmatched acoustic efficiency while contributing to a greener planet."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-12-screenshot2020-12-19at11-51-45.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "variant": "tags",
+   "items": [
+    {
+     "text": "Flat Panels"
+    },
+    {
+     "text": "Textured Panels"
+    },
+    {
+     "text": "Printed Panels"
+    },
+    {
+     "text": "PET Clouds"
+    },
+    {
+     "text": "PET Baffles"
+    },
+    {
+     "text": "Modular Panels"
+    }
+   ],
+   "title": "Different Types of PET Acoustic Panels"
+  },
+  {
+   "type": "prose",
+   "title": "PET Acoustic Panels Applications: Live Arch",
+   "content": [
+    {
+     "type": "p",
+     "text": "PET acoustic panels, crafted from eco-friendly recycled polyester fibers, have revolutionized sound management across diverse spaces in UAE, particularly through providers like Live Arch. Their versatility makes them an ideal choice for applications ranging from modern offices, where they enhance productivity by reducing noise in open layouts, to educational institutions that demand clear acoustics for effective learning. We are the best PET Acoustic Panel Suppliers in UAE. Beyond functionality, their lightweight yet robust nature ensures easy installation in creative designs for walls, ceilings, and partitions. Similarly, residential spaces increasingly adopt PET panels to enhance privacy and reduce noise pollution, offering a tranquil retreat from bustling urban life. Live Arch stands out by providing innovative, customized designs, allowing the integration of these panels into ceilings, walls, and partitions in visually appealing and functional ways."
+    }
+   ],
+   "images": []
+  }
+ ],
+ "description": "Live Arch is a leading supplier of acoustic PET panels across the UAE, GCC, and Saudi Arabia. These panels are designed to enhance acoustic performance by…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-12-pet-acoustics-001.webp",
+   "alt": "The Best PET Panels Suppliers in UAE , GCC, Saudi Arabia, Africa"
+  },
+  {
+   "src": "/images/site/2025-12-screenshot2020-12-19at11-51-45.webp",
+   "alt": ""
+  }
+ ]
+}

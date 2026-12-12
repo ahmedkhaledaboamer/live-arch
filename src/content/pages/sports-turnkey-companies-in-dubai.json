@@ -1,0 +1,104 @@
+{
+ "id": "sports-turnkey-companies-in-dubai",
+ "path": "/sports-turnkey-companies-in-dubai/",
+ "type": "service",
+ "group": "commercial",
+ "parent": "/commercial-amenities/",
+ "order": 4,
+ "seoTitle": "Sports Turnkey - Live Arch",
+ "title": "Custom Sports & Leisure Space Design & Build in Dubai",
+ "name": "Sports Turnkey",
+ "heroImage": {
+  "src": "/images/site/2025-05-sports-turneky-project.webp",
+  "alt": "Custom Sports & Leisure Space Design & Build in Dubai"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "At Live Arch, we specialize in providing high-quality sports flooring solutions in Dubai, designed to support athletes in delivering their best performance. We understand that every sport has specific surface requirements, which is why we offer customized flooring tailored to meet international standards for various sports activities. Our expert team is dedicated to constructing durable, safe, and reliable sports surfaces that enhance comfort, reduce player fatigue, and minimize the risk of injury. Whether it’s for indoor courts, gymnasiums, or outdoor sports arenas, our flooring systems combine advanced technology with superior craftsmanship—making Live Arch a trusted choice for sports flooring in the UAE."
+    },
+    {
+     "type": "p",
+     "text": "At Live Arch, we begin every project with a thorough site inspection to ensure the perfect flooring solution for your space. Our expert team will assess the area, engage in detailed discussions to understand your needs, and offer honest, impartial advice tailored to your property—be it residential or commercial. With a strong commitment to quality and customer satisfaction, we help you make informed decisions by recommending the most suitable sports flooring options based on your requirements. Backed by years of industry expertise, we guarantee exceptional flooring installation that combines durability, safety, and performance. Contact us today to discover the best sports flooring solutions in Dubai."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "prose",
+   "title": "Why Choose Live Arch for Your Sports Flooring Needs in Dubai?",
+   "content": [
+    {
+     "type": "p",
+     "text": "With countless providers in the market, choosing the right partner for your sports flooring project can be overwhelming. At Sport Floor, we stand out through a commitment to quality, transparency, and customer satisfaction."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "features",
+   "items": [
+    {
+     "title": "Core Values You Can Trust",
+     "text": [
+      "We believe in doing the job right—every single time. Our team operates with integrity, consistency, and professionalism, ensuring our clients receive reliable, long-lasting results. It’s this commitment that earns the trust and loyalty of our customers and fuels our continued growth in the UAE."
+     ],
+     "list": []
+    },
+    {
+     "title": "Customer-Centric Approach",
+     "text": [
+      "We don’t just install floors—we guide you to the best solution for your needs. By taking a consultative approach, our expert team listens closely, understands your requirements, and offers customized sports flooring options that meet international standards. After all, you’re the one using the facility, and we want it to be perfect for your athletes, space, and budget."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "variant": "feature",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-05-jogging-track.webp",
+      "alt": "Jogging Track"
+     },
+     "title": "Jogging Track",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-sports-flooring.webp",
+      "alt": "Sports Flooring"
+     },
+     "title": "Sports Flooring",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-sports-equipment.webp",
+      "alt": "Sports Equipment"
+     },
+     "title": "Sports Equipment",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    }
+   ]
+  }
+ ],
+ "description": "At Live Arch, we specialize in providing high-quality sports flooring solutions in Dubai, designed to support athletes in delivering their best performance.…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-05-sports-turneky-project.webp",
+   "alt": "Custom Sports & Leisure Space Design & Build in Dubai"
+  }
+ ]
+}

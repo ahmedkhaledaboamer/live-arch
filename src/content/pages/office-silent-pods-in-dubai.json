@@ -1,0 +1,100 @@
+{
+ "id": "office-silent-pods-in-dubai",
+ "path": "/office-silent-pods-in-dubai/",
+ "type": "service",
+ "group": "commercial",
+ "parent": "/commercial-amenities/",
+ "order": 1,
+ "seoTitle": "Silent Pods - Live Arch",
+ "title": "Silent Pod in Dubai",
+ "name": "Office Silent Pods",
+ "heroImage": {
+  "src": "/images/site/2025-05-office-slient-pods.webp",
+  "alt": "Silent Pod in Dubai"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Live Arch Silent Pods are innovative, soundproof workstations designed to deliver peace, privacy, and productivity in today’s fast-paced environments. Whether you’re working in a busy office, co-working space, or open-plan layout, these modern pods offer a distraction-free zone with acoustic insulation and ergonomic comfort. Thoughtfully crafted for professionals who need quiet to concentrate, Live Arch Silent Pods enhance focus, support well-being, and optimize space efficiency—making them an ideal solution for noise-sensitive work environments in Dubai and beyond."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "cards",
+   "variant": "feature",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-05-slient-pods.webp",
+      "alt": "Single Pods"
+     },
+     "title": "Single Pods",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-meeting-pod.webp",
+      "alt": "Duo Pods"
+     },
+     "title": "Duo Pods",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-duo-pod.webp",
+      "alt": "Meeting Pods"
+     },
+     "title": "Meeting Pods",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-gamerspods.webp",
+      "alt": "Gamer Pods"
+     },
+     "title": "Gamer Pods",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-meditation-pods.webp",
+      "alt": "Meditation Pods"
+     },
+     "title": "Meditation Pods",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-media-pods.webp",
+      "alt": "Media Pods"
+     },
+     "title": "Media Pods",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    }
+   ]
+  }
+ ],
+ "description": "Live Arch Silent Pods are innovative, soundproof workstations designed to deliver peace, privacy, and productivity in today’s fast-paced environments.…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-05-office-slient-pods.webp",
+   "alt": "Silent Pod in Dubai"
+  }
+ ]
+}

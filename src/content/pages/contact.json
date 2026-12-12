@@ -1,0 +1,38 @@
+{
+ "id": "contact",
+ "path": "/contact/",
+ "type": "contact",
+ "seoTitle": "Contact - Live Arch",
+ "title": "Enter You Personal Details",
+ "name": "Contact",
+ "heroImage": null,
+ "blocks": [
+  {
+   "type": "prose",
+   "title": "Get in touch",
+   "content": [
+    {
+     "type": "p",
+     "text": "Discussion of the project does not oblige you to anything: we will tell you about ourselves and options for implementing your ideas, and you will decide on cooperation."
+    },
+    {
+     "type": "ul",
+     "items": [
+      {
+       "text": "Address Dry Docks Warehouse 139B - Al Jadaf - Dubai - United Arab Emirates"
+      },
+      {
+       "text": "Email Address nijas@live-arch.com"
+      },
+      {
+       "text": "Phone number +971 5227 03144"
+      }
+     ]
+    }
+   ],
+   "images": []
+  }
+ ],
+ "description": "Discussion of the project does not oblige you to anything: we will tell you about ourselves and options for implementing your ideas, and you will decide on…",
+ "gallery": []
+}

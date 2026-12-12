@@ -1,0 +1,23 @@
+{
+ "id": "blog",
+ "path": "/blog/",
+ "type": "blog",
+ "seoTitle": "Blog - Live Arch",
+ "title": "Design First, Absorb Second",
+ "name": "Blog",
+ "heroImage": null,
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Design First, Absorb Second Why Aesthetics Now Drive Acoustic Specification There was a time when acoustic treatment was the thing you added after the design was finished — a grey panel bolted to a wall once someone complained about echo in the boardroom, or a slab of foam wedged behind a false ceiling where nobody […]"
+    }
+   ],
+   "images": []
+  }
+ ],
+ "description": "Design First, Absorb Second Why Aesthetics Now Drive Acoustic Specification There was a time when acoustic treatment was the thing you added after the design…",
+ "gallery": []
+}

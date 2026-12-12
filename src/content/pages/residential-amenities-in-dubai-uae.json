@@ -1,0 +1,168 @@
+{
+ "id": "residential-amenities-in-dubai-uae",
+ "path": "/residential-amenities-in-dubai-uae/",
+ "type": "hub",
+ "group": "residential",
+ "seoTitle": "Residential Amenities - Live Arch",
+ "title": "Live Arch Luxury Amenities – Luxury Residential Amenities Solutions in Dubai & UAE",
+ "name": "Residential Amenities",
+ "heroImage": {
+  "src": "/images/site/2025-10-home-theatre-design.webp",
+  "alt": "Luxury Theater Design Selection"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Luxury amenities today are not just about adding expensive features to a space. They are about creating an experience that people can feel the moment they walk in. Whether it’s a private home, a hotel, or a commercial project, the way a space looks, sounds, and functions matters more than ever. People expect comfort, but they also expect a certain level of sophistication. That’s where well-designed luxury amenities make a real difference."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "When we talk about luxury amenities, we’re referring to elements like home cinemas, VIP seating, auditorium seating, motorized curtains, acoustic flooring, and smart automation. But it’s not just about listing features. What actually matters is how all of this comes together. A reclining seat is not just a chair when it’s designed for long hours of comfort. Lighting is not just brightness when it sets the mood of the entire space. Even flooring plays a role, especially when sound and acoustics are involved."
+    },
+    {
+     "type": "p",
+     "text": "In premium spaces, details quietly do the heavy lifting. A well-crafted cinema room, for example, is not just about a screen and speakers. The seating has to feel right, the acoustics should be balanced, and the lighting should not distract but enhance the experience. The same goes for auditoriums or entertainment areas. When everything is aligned, people may not notice each element individually, but they will definitely feel the difference."
+    },
+    {
+     "type": "p",
+     "text": "There’s also a growing demand for personalization. No two spaces are the same, and that’s exactly how luxury amenities should be approached. Some clients want a private cinema that feels like a commercial theater. Others want something more subtle and integrated into their living space. The approach changes, but the intention stays the same, which is to create something that feels effortless and premium at the same time."
+    },
+    {
+     "type": "p",
+     "text": "Home cinemas, in particular, have become one of the most requested features in modern luxury homes. It’s not just about watching movies anymore. It’s about having a dedicated space where everything is designed for comfort and immersion. From the way the seats recline to how the lighting fades, every small detail adds to the overall experience. When done right, it doesn’t feel like an add-on. It feels like the most important room in the house."
+    },
+    {
+     "type": "p",
+     "text": "At the end of the day, luxury amenities are not about showing off. They are about making spaces more enjoyable, more functional, and more memorable. When the design is thoughtful and the execution is precise, the result speaks for itself. That’s what truly defines a premium space today."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "cards",
+   "variant": "link",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-10-download-32.webp",
+      "alt": "RECLINERS"
+     },
+     "title": "Home Cinema Seating",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/auditorium-acoustics/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-10-dedicated-home-theater-solution.webp",
+      "alt": "Custom 4K Audio/Visual Engineering"
+     },
+     "title": "Motorized Curtains",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/wall-acoustics/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-10-flooring-b1.webp",
+      "alt": "Premium Floorings & Carpets"
+     },
+     "title": "Premium Floorings & Carpets",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/flooring-solutions-in-dubai/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-10-sauna-steam-banner.webp",
+      "alt": "Sauna Steam"
+     },
+     "title": "Sauna Steam",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/sauna-steam-room-turnkey-project-in-duabi/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2026-04-home-spa.webp",
+      "alt": "Home SPA"
+     },
+     "title": "Home SPA",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/home-spa-turnkey-in-dubai/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-jacuzzi.webp",
+      "alt": "Jacuzzi"
+     },
+     "title": "Jacuzzi",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/jacuzzi-in-dubai/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-homegymmirror.webp",
+      "alt": "Home GYM"
+     },
+     "title": "Home GYM",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/home-gym-turnkey-in-dubai/",
+      "label": "Explore"
+     }
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-kids-play-area.webp",
+      "alt": "Kids Play Area"
+     },
+     "title": "Kids Play Area",
+     "subtitle": "",
+     "text": [],
+     "link": {
+      "href": "/luxury-home-amenities-kids-play-area-in-dubai/",
+      "label": "Explore"
+     }
+    }
+   ]
+  }
+ ],
+ "description": "Luxury amenities today are not just about adding expensive features to a space. They are about creating an experience that people can feel the moment they…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-10-home-theatre-design.webp",
+   "alt": "Luxury Theater Design Selection"
+  }
+ ]
+}

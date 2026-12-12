@@ -1,0 +1,207 @@
+{
+ "id": "home",
+ "path": "/",
+ "type": "home",
+ "seoTitle": "Home - Live Arch",
+ "title": "Luxury Amenities in Dubai",
+ "name": "Home",
+ "heroImage": {
+  "src": "/images/site/2025-05-livearch-h1-scaled.webp",
+  "alt": "Luxury Amenities in Dubai"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Live Arch is a trusted name in luxury amenities, offering bespoke solutions that transform ordinary spaces into extraordinary lifestyle experiences. Specializing in the design and execution of state-of-the-art home cinemas, private gyms, luxurious swimming pools, jacuzzis, saunas, and steam rooms, we combine cutting-edge technology with timeless design to elevate your living environment. Our experienced team works closely with clients, understanding their unique preferences and vision to craft tailored spaces that reflect personal style and sophistication. With a commitment to exceptional quality, seamless project execution, and meticulous attention to detail, Live Arch goes beyond construction — we create immersive spaces that redefine comfort, wellness, and luxury living."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "features",
+   "title": "Designing the Future One Room at a Time",
+   "items": [
+    {
+     "title": "Our Mission",
+     "text": [
+      "Our mission is to redefine modern living by delivering bespoke luxury amenities that blend design, innovation, and functionality. We are committed to crafting immersive spaces—from custom home cinemas and private gyms to exquisite swimming pools and wellness retreats—that elevate everyday lifestyles with comfort, elegance, and uncompromised quality."
+     ],
+     "list": []
+    },
+    {
+     "title": "Our Vision",
+     "text": [
+      "To become the leading name in luxury lifestyle solutions across the UAE and beyond, by setting the benchmark for personalized design, technological excellence, and exceptional client experience in every space we transform. To lead the future of luxury living by shaping spaces that redefine comfort, performance, and prestige."
+     ],
+     "list": []
+    },
+    {
+     "title": "Why Choose Live Arch?",
+     "text": [
+      "At Live Arch, we combine technical engineering with high-end luxury design. Trusted by clients from Emirates Hills to ADNOC, we specialize in delivering turnkey home cinemas, wellness suites, and smart amenities. We ensure every project meets rigorous acoustic and safety standards, providing you with a seamless, high-performance living space that stands the test of time."
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "variant": "feature",
+   "title": "Experience Power Thoughtful Interior Design",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-05-al-yasmina-british-school-aldar1.webp",
+      "alt": "Al Yasmina British School - Aldar"
+     },
+     "title": "Al Yasmina British School - Aldar",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-north-gate-british-school.webp",
+      "alt": "North Gate British School"
+     },
+     "title": "North Gate British School",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-wpc-decking-nikki-beach-pearl-jumeriah.webp",
+      "alt": "Nikki Beach Pearl Jumeirah"
+     },
+     "title": "Nikki Beach Pearl Jumeirah",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-28-02-pm.webp",
+      "alt": "ADNOC Auditorium Revamp Project – Al Dana ADNOC Auditorium Revamp Project – Al Dana"
+     },
+     "title": "ADNOC Auditorium Revamp Project – Al Dana ADNOC Auditorium Revamp Project – Al Dana",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-5-54-34-pm-1-1.webp",
+      "alt": "Binghati – WPC Cladding Project"
+     },
+     "title": "Binghati – WPC Cladding Project",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-11-whatsapp-image-2025-11-15-at-18-33-35-f4b1e201.webp",
+      "alt": "GEMS School of Research and Innovation"
+     },
+     "title": "GEMS School of Research and Innovation",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-whatsapp-image-2025-11-09-at-5-06-40-am.webp",
+      "alt": "Yas Acres project for GCL company – Pergola work"
+     },
+     "title": "Yas Acres project for GCL company – Pergola work",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-12-whatsapp-image-2025-12-09-at-8-50-52-pm.webp",
+      "alt": "Emirates Hills Home Theatre Project"
+     },
+     "title": "Emirates Hills Home Theatre Project",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "/images/site/2025-05-live3.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-05-live4.webp",
+     "alt": ""
+    }
+   ],
+   "title": "Discover the Art of Interior Transformation"
+  },
+  {
+   "type": "features",
+   "items": [
+    {
+     "title": "Khalid A",
+     "text": [
+      "Live Arch completely transformed my villa into a true luxury retreat. From the private gym to the home cinema, every detail was executed flawlessly. Their team understood exactly what I wanted and brought it to life beyond my expectations.\""
+     ],
+     "list": []
+    },
+    {
+     "title": "Fatima & Omar H",
+     "text": [
+      "The jacuzzi and sauna Live Arch designed for us are pure indulgence. The craftsmanship and technology are world-class, and the entire experience from planning to execution was seamless. It truly feels like living in a five-star resort every day."
+     ],
+     "list": []
+    },
+    {
+     "title": "Ayesha S",
+     "text": [
+      "\"Live Arch is the definition of luxury done right. The home cinema they built for us combines cutting-edge technology with timeless design. It’s now the centerpiece of our home, and every movie night feels like a grand experience.\""
+     ],
+     "list": []
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "content": [],
+   "images": [
+    {
+     "src": "/images/site/2025-05-live1.webp",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "description": "Live Arch is a trusted name in luxury amenities, offering bespoke solutions that transform ordinary spaces into extraordinary lifestyle experiences.…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-05-livearch-h1-scaled.webp",
+   "alt": "Luxury Amenities in Dubai"
+  },
+  {
+   "src": "/images/site/2025-05-live3.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-05-live4.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-05-live1.webp",
+   "alt": ""
+  }
+ ]
+}

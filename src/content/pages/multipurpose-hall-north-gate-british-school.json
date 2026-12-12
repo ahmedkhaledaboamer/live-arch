@@ -1,0 +1,85 @@
+{
+ "id": "multipurpose-hall-north-gate-british-school",
+ "path": "/tp-portfolios/multipurpose-hall-north-gate-british-school/",
+ "type": "project",
+ "seoTitle": "NORTH GATE BRITISH SCHOOL - Live Arch",
+ "title": "North Gate British School",
+ "name": "North Gate British School",
+ "heroImage": {
+  "src": "/images/site/2025-05-north-gate-british-school.webp",
+  "alt": "North Gate British School"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "title": "North Gate British School – Multipurpose Hall",
+   "content": [
+    {
+     "type": "h",
+     "level": 3,
+     "text": "Project Overview"
+    },
+    {
+     "type": "p",
+     "text": "A multipurpose hall needs to handle everything from assemblies to cultural events without missing a beat. Live Arch delivered a full turnkey solution for North Gate British School, building a versatile hall that supports performances, presentations, indoor activities, and student events."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "features",
+   "title": "Scope of Work",
+   "items": [
+    {
+     "title": "Acoustic Treatment",
+     "text": [
+      "We designed the acoustic environment to support clear speech and balanced sound. Wall panels, absorption layers, and controlled reflections help the hall work well for both music and spoken programs."
+     ],
+     "list": []
+    },
+    {
+     "title": "Interior Finishing",
+     "text": [
+      "The interior design is clean and modern with durable, school-friendly materials. Warm tones, clean lines, and well-placed details create a space that feels open while keeping attention on the stage and event area."
+     ],
+     "list": []
+    },
+    {
+     "title": "Flexible AV System",
+     "text": [
+      "The hall now includes an integrated AV system with projection, audio distribution, lighting support, and centralized control. It’s built for fast setup, easy use, and different event formats."
+     ],
+     "list": []
+    },
+    {
+     "title": "Seating Flexibility",
+     "text": [
+      "The space supports multiple seating layouts. From fixed arrangements to open floor setups, the hall adapts to school programs, sports activities, and community events."
+     ],
+     "list": []
+    },
+    {
+     "title": "The Result",
+     "text": [
+      "The multipurpose hall is now a core part of daily school life. It’s bright, clear, and functional. Students and faculty get a space that helps events run smoothly and creates a strong sense of community inside the school."
+     ],
+     "list": []
+    },
+    {
+     "title": "Why Live Arch",
+     "text": [
+      "This project reflects our experience in multipurpose hall design, acoustic engineering, AV integration, and turnkey school projects across the UAE. We create environments that support learning, performance, and student engagement."
+     ],
+     "list": []
+    }
+   ]
+  }
+ ],
+ "description": "A multipurpose hall needs to handle everything from assemblies to cultural events without missing a beat. Live Arch delivered a full turnkey solution for…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-05-north-gate-british-school.webp",
+   "alt": "North Gate British School"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "home-spa-turnkey-in-dubai",
+ "path": "/home-spa-turnkey-in-dubai/",
+ "type": "service",
+ "group": "residential",
+ "parent": "/residential-amenities-in-dubai-uae/",
+ "order": 5,
+ "seoTitle": "Home SPA - Live Arch",
+ "title": "Home Spa Solution in Dubai",
+ "name": "Home Spa",
+ "heroImage": {
+  "src": "/images/site/2025-05-home-spa-turnkey-project.webp",
+  "alt": "Home Spa Solution in Dubai"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "At Live Arch Contracting, we believe a spa is more than just a space — it’s a sanctuary of relaxation, wellness, and luxury. The interior design of your spa plays a vital role in setting the tone for a serene and rejuvenating experience, helping your guests escape into a world of calm and indulgence. Whether you’re launching a new spa or upgrading an existing one, our bespoke spa interior fit-out services in Dubai are designed to bring your vision to life. With a focus on elegance, functionality, and comfort, we craft spa environments that reflect your brand identity while delivering a soothing, unforgettable experience to every visitor."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Designing the ideal spa room is all about striking the perfect balance between aesthetics, functionality, and atmosphere. At Live Arch Contracting, our experienced spa interior designers in Dubai collaborate closely with you to bring your wellness vision to life. From selecting calming color palettes to integrating high-end, luxurious materials, every detail is carefully considered to create a tranquil, immersive space. Whether you’re building a new spa or enhancing an existing one, we ensure the final result is a serene sanctuary that soothes the senses and elevates the overall experience."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-05-luxury-home-spa-in-dubai.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "variant": "feature",
+   "title": "Designing the Perfect Home Spa Space, Climate & Comfort",
+   "items": [
+    {
+     "image": {
+      "src": "/images/site/2025-05-spa-room.webp",
+      "alt": "Spa Room"
+     },
+     "title": "Spa Room",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-moroccan-bath.webp",
+      "alt": "Moroccan Bath"
+     },
+     "title": "Moroccan Bath",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    },
+    {
+     "image": {
+      "src": "/images/site/2025-05-turkish-bath.webp",
+      "alt": "Turkish Bath"
+     },
+     "title": "Turkish Bath",
+     "subtitle": "",
+     "text": [],
+     "link": null
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "h",
+     "level": 3,
+     "text": "Transforming Spaces into Stylish Spa sanctuaries"
+    },
+    {
+     "type": "p",
+     "text": "At Live Arch, we understand that every spa is a unique reflection of its brand and clientele. Creating a truly unforgettable spa experience requires more than just beautiful design—it calls for a personalized approach that aligns perfectly with your brand identity, vision, and values. That’s why we specialize in delivering custom spa interior fit-out solutions in Dubai, tailored to elevate your space into a serene sanctuary of relaxation and style."
+    },
+    {
+     "type": "p",
+     "text": "Whether you envision a sleek, contemporary spa, a calming, zen-inspired retreat, or a lavish, high-end wellness haven, our expert team works closely with you to bring that vision to life. Every detail—from soothing color palettes and lighting to premium materials and custom furnishings—is carefully curated to craft a seamless and immersive experience that resonates with your guests and strengthens your brand presence."
+    },
+    {
+     "type": "p",
+     "text": "With years of experience in luxury spa interior design and a commitment to precision, Live Arch is your trusted partner for spa fit-out projects across Dubai and the UAE. Whether you’re launching a boutique day spa or transforming a large-scale wellness center, our skilled architects, designers, and craftsmen deliver excellence at every stage—from concept to completion."
+    },
+    {
+     "type": "p",
+     "text": "Let us turn your vision into a sophisticated spa environment that promotes relaxation, wellness, and unforgettable guest experiences. Contact Live Arch today and discover how we can redefine your space with innovative spa interior fit-out services in Dubai that are as distinctive and refined as your business."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-05-luxury-home-spa.webp",
+     "alt": ""
+    }
+   ]
+  }
+ ],
+ "description": "At Live Arch Contracting, we believe a spa is more than just a space — it’s a sanctuary of relaxation, wellness, and luxury. The interior design of your spa…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-05-home-spa-turnkey-project.webp",
+   "alt": "Home Spa Solution in Dubai"
+  },
+  {
+   "src": "/images/site/2025-05-luxury-home-spa-in-dubai.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-05-luxury-home-spa.webp",
+   "alt": ""
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "stretch-ceiling",
+ "path": "/stretch-ceiling/",
+ "type": "service",
+ "group": "acoustics",
+ "parent": "/acoustics-products-in-dubai/",
+ "order": 5,
+ "seoTitle": "Stretch Ceiling - Live Arch",
+ "title": "Stretch Ceiling Solutions: Live Arch Luxury Amenities in Dubai, UAE, GCC, and Africa",
+ "name": "Stretch Ceiling",
+ "heroImage": {
+  "src": "/images/site/2025-12-tym-the-holladay-cinema-02-slide.webp",
+  "alt": "Home theater soundproofing and room-within-a-room build Palm Jumeirah Dubai"
+ },
+ "blocks": [
+  {
+   "type": "prose",
+   "content": [
+    {
+     "type": "p",
+     "text": "Live Arch is a trusted leader in providing high-quality stretch ceiling solutions for residential, commercial, and hospitality spaces across Dubai, UAE, GCC, Africa, and Europe. Stretch ceilings are an innovative, modern alternative to traditional ceiling finishes, offering a seamless, customizable design that enhances both aesthetics and functionality. Live Arch specializes in tailored solutions that incorporate premium materials, cutting-edge printing technology, and energy-efficient lighting systems. These ceilings are available in a wide range of textures, colors, and finishes, including matte, glossy, and translucent options, enabling unique designs to complement any interior theme. With easy installation, durability, and moisture-resistant properties, stretch ceilings are ideal for homes, offices, hotels, and retail spaces. Live Arch commitment to craftsmanship, sustainability, and customer satisfaction ensures every project is executed to perfection, making them the preferred choice for stretch ceiling installations in the region."
+    }
+   ],
+   "images": []
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "/images/site/2025-12-starry-sky-ceilings-1024x683-1.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-starry-sky-ceilings-home-theater-1024x672-1.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "prose",
+   "title": "Stretch Ceiling Solutions by Live Arch: Enhancing Interiors with Elegance and Functionality",
+   "content": [
+    {
+     "type": "p",
+     "text": "Live Arch has established itself as a premier provider of stretch ceiling solutions in Dubai, UAE, GCC, and Africa, catering to diverse client needs with innovative and modern designs. Stretch ceilings have gained significant popularity in the region due to their ability to transform spaces into sleek, luxurious interiors while offering practical benefits like durability, easy maintenance, and moisture resistance—especially crucial in the high-humidity climates of the Gulf. Stretch ceilings are revolutionizing interior design in Dubai, the UAE, GCC, and Africa, and Live Arch leads the way with innovative solutions tailored to the region’s needs. Whether you’re creating a luxurious villa in Dubai, upgrading a retail space in the GCC, or developing a modern commercial project in Africa, Live Arch delivers unmatched quality and service to elevate your interiors."
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/site/2025-12-37ae9be45a3106b350d99e17653e43b4-645x1024-1.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "/images/site/2025-12-how-to-make-a-star-ceiling-0-570x696-1.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-starry-sky-ceilings-1024x683-1-570x683-1.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-starry-sky-ceilings-home-theater-1024x672-1-570x672-1.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-37ae9be45a3106b350d99e17653e43b4-570x696-1.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-tym-the-holladay-cinema-02-slide-570x667-1.webp",
+     "alt": ""
+    },
+    {
+     "src": "/images/site/2025-12-stretch-ceiling-3d-illusion-starry-sky-ceilings-contractors-toronto-1024x683-1-570x683-1.webp",
+     "alt": ""
+    }
+   ],
+   "title": "Live Arch Stretch / Star Ceiling: Image Gallery"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Residential Spaces",
+     "a": "Stretch ceilings add a touch of elegance to homes, creating visually stunning living rooms, bedrooms, and kitchens. Homeowners in Dubai and GCC often opt for custom designs, including backlit options that create a unique ambiance"
+    },
+    {
+     "q": "Commercial Spaces",
+     "a": "In offices, retail stores, and shopping malls, stretch ceilings are used for their acoustic benefits, branding opportunities, and sleek aesthetics. For example, printed ceilings in malls enhance branding while reducing noise levels."
+    },
+    {
+     "q": "Hotels and Restaurants",
+     "a": "Luxury hotels and fine dining establishments across the UAE and Africa utilize stretch ceilings to create bespoke environments. Translucent and glossy finishes with integrated lighting enhance the ambiance and set the mood for guests."
+    },
+    {
+     "q": "Gyms and Spas",
+     "a": "Stretch ceilings are a practical choice for gyms and spas, as their moisture resistance and customizable designs ensure a functional yet stylish solution in humid environments."
+    }
+   ],
+   "title": "Live Arch Stretch / Star Ceiling: Image Gallery"
+  }
+ ],
+ "description": "Live Arch is a trusted leader in providing high-quality stretch ceiling solutions for residential, commercial, and hospitality spaces across Dubai, UAE, GCC…",
+ "gallery": [
+  {
+   "src": "/images/site/2025-12-tym-the-holladay-cinema-02-slide.webp",
+   "alt": "Home theater soundproofing and room-within-a-room build Palm Jumeirah Dubai"
+  },
+  {
+   "src": "/images/site/2025-12-starry-sky-ceilings-1024x683-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-starry-sky-ceilings-home-theater-1024x672-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-37ae9be45a3106b350d99e17653e43b4-645x1024-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-how-to-make-a-star-ceiling-0-570x696-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-starry-sky-ceilings-1024x683-1-570x683-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-starry-sky-ceilings-home-theater-1024x672-1-570x672-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-37ae9be45a3106b350d99e17653e43b4-570x696-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-tym-the-holladay-cinema-02-slide-570x667-1.webp",
+   "alt": ""
+  },
+  {
+   "src": "/images/site/2025-12-stretch-ceiling-3d-illusion-starry-sky-ceilings-contractors-toronto-1024x683-1-570x683-1.webp",
+   "alt": ""
+  }
+ ]
+}
